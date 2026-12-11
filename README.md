@@ -8,7 +8,7 @@ Curated `.suta` Lyric Study Bundles (bilingual LRC + Schema v4 paragraph grammar
 
 ## 在线检索与打包下载 / Search & Download
 
-- **静态搜索站（GitHub Pages）**：支持按歌名、歌手、语种方向与外链音源筛选，支持单首下载 `.suta` / `.lrc`、在线预览双语歌词与语法要点，以及勾选多首一键打包 ZIP 下载。
+- **静态搜索站（GitHub Pages）**：支持按歌名、歌手（支持平假名 / 片假名混搜）、语种方向与外链音源筛选，支持单首下载 `.suta` / `.lrc`、在线预览双语歌词与语法要点、勾选多首打包下载，以及**一键下载各语种全部歌曲压缩包**（`.suta` / `.lrc`）。
 - **开箱体验包（Starter Packs，25 首精选）**：
   - [`SakuraUta-Starter-Pack-zh-CN-25.zip`](site/packs/SakuraUta-Starter-Pack-zh-CN-25.zip)（日译简中，含网易云 + YouTube 双外链）
   - [`SakuraUta-Starter-Pack-en-25.zip`](site/packs/SakuraUta-Starter-Pack-en-25.zip)（日译英，含网易云 + YouTube 双外链）

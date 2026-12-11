@@ -144,11 +144,15 @@ async function main() {
   );
 
   let existingStarterPacks = [];
+  let existingFullPacks = [];
   if (existsSync(OUTPUT_PATH)) {
     try {
       const prev = JSON.parse(await readFile(OUTPUT_PATH, 'utf8'));
       if (Array.isArray(prev.starterPacks)) {
         existingStarterPacks = prev.starterPacks;
+      }
+      if (Array.isArray(prev.fullPacks)) {
+        existingFullPacks = prev.fullPacks;
       }
     } catch {
       // ignore
@@ -164,6 +168,7 @@ async function main() {
       languagePairs: pairStats
     },
     starterPacks: existingStarterPacks,
+    fullPacks: existingFullPacks,
     songs
   };
 

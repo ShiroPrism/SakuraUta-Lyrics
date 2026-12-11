@@ -6,7 +6,11 @@ const I18N = {
     heroDesc:
       '搜索并下载适配 SakuraUta 的 .suta 歌词学习包（内含双语时间轴、Schema v4 段落语法解析与网易云 / YouTube 外链音源），也提供纯双语 .lrc 文件。下载后放入「设置 → 媒体库 → 歌词文件夹」即可听歌学习。',
     starterLabel: '新手 25 首精选开箱体验包（含双平台外链）：',
-    searchPlaceholder: '搜索歌名或歌手（按 / 聚焦）…',
+    fullPackLabel: '一键下载全部歌曲压缩包（按语种整库打包）：',
+    fullPackUnit: '首',
+    fullPackSutaBtn: (mb) => `下载全部 .suta (${mb} MB)`,
+    fullPackLrcBtn: (mb) => `下载全部 .lrc (${mb} MB)`,
+    searchPlaceholder: '搜索歌名或歌手（按 / 聚焦，支持平/片假名混搜）…',
     sourceAll: '全部音源',
     sourceNetease: '含网易云外链',
     sourceYoutube: '含 YouTube 外链',
@@ -50,7 +54,11 @@ const I18N = {
     heroDesc:
       'Search and download .suta Lyric Study Bundles (bilingual timed lyrics, Schema v4 paragraph grammar analysis, and NetEase / YouTube audio sources) or standalone bilingual .lrc files for SakuraUta.',
     starterLabel: '25-Song Curated Starter Packs (NetEase + YouTube):',
-    searchPlaceholder: 'Search song title or artist (press / to focus)…',
+    fullPackLabel: 'Download Complete Catalog Archives (ZIP):',
+    fullPackUnit: 'tracks',
+    fullPackSutaBtn: (mb) => `Download All .suta (${mb} MB)`,
+    fullPackLrcBtn: (mb) => `Download All .lrc (${mb} MB)`,
+    searchPlaceholder: 'Search song title or artist (press / to focus, kana-insensitive)…',
     sourceAll: 'All Sources',
     sourceNetease: 'Has NetEase',
     sourceYoutube: 'Has YouTube',
@@ -96,6 +104,7 @@ const state = {
   lang: localStorage.getItem('sakurauta-lyrics-ui-lang') || (navigator.language.startsWith('zh') ? 'zh' : 'en'),
   theme: localStorage.getItem('sakurauta-lyrics-theme') || 'light',
   catalog: null,
+  fullPackId: '',
   query: '',
   langFilter: 'all',
   sourceFilter: 'all',
@@ -115,7 +124,8 @@ function t(key) {
 function normalizeText(value) {
   return String(value || '')
     .normalize('NFKC')
-    .toLowerCase();
+    .toLowerCase()
+    .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
 }
 
 function buildAssetUrl(pair, kind, songId) {
@@ -170,6 +180,7 @@ function applyThemeAndLang() {
   if (state.catalog) {
     document.getElementById('global-stats-pill').textContent = t('statsPill')(state.catalog.stats);
     renderStarterPacks();
+    renderFullPacks();
     renderLangPills();
     renderSongs();
     updateBatchBar();
@@ -187,6 +198,41 @@ function renderStarterPacks() {
     a.textContent = t('packLabel')(pack);
     wrap.appendChild(a);
   }
+}
+
+function renderFullPacks() {
+  const packs = state.catalog?.fullPacks || [];
+  const section = document.getElementById('full-packs');
+  if (packs.length === 0) {
+    section.hidden = true;
+    return;
+  }
+  section.hidden = false;
+  const select = document.getElementById('full-pack-select');
+  const preferredDefault = state.lang === 'zh' ? 'ja-to-zh-CN' : 'ja-to-en';
+  if (!state.fullPackId || !packs.some((p) => p.id === state.fullPackId)) {
+    state.fullPackId = packs.some((p) => p.id === preferredDefault) ? preferredDefault : packs[0].id;
+  }
+
+  select.innerHTML = '';
+  for (const pack of packs) {
+    const opt = document.createElement('option');
+    opt.value = pack.id;
+    const label = state.lang === 'zh' ? pack.labelZh : pack.labelEn;
+    opt.textContent = `${label} (${pack.count.toLocaleString()} ${t('fullPackUnit')})`;
+    opt.selected = pack.id === state.fullPackId;
+    select.appendChild(opt);
+  }
+
+  const active = packs.find((p) => p.id === state.fullPackId) || packs[0];
+  const dlLrc = document.getElementById('full-pack-dl-lrc');
+  const dlSuta = document.getElementById('full-pack-dl-suta');
+  dlLrc.href = active.lrc.href;
+  dlLrc.setAttribute('download', active.lrc.fileName);
+  dlLrc.textContent = t('fullPackLrcBtn')((active.lrc.bytes / 1048576).toFixed(2));
+  dlSuta.href = active.suta.href;
+  dlSuta.setAttribute('download', active.suta.fileName);
+  dlSuta.textContent = t('fullPackSutaBtn')((active.suta.bytes / 1048576).toFixed(2));
 }
 
 function renderLangPills() {
@@ -735,15 +781,34 @@ function wireEvents() {
   const searchInput = document.getElementById('search-input');
   const searchClear = document.getElementById('search-clear');
   let searchTimer = null;
+  let isComposing = false;
 
-  searchInput.addEventListener('input', () => {
-    searchClear.hidden = searchInput.value.length === 0;
+  const commitSearch = () => {
     clearTimeout(searchTimer);
     searchTimer = setTimeout(() => {
       state.query = searchInput.value;
       state.limit = PAGE_SIZE;
       applyFilters();
     }, 100);
+  };
+
+  searchInput.addEventListener('compositionstart', () => {
+    isComposing = true;
+    clearTimeout(searchTimer);
+  });
+
+  searchInput.addEventListener('compositionend', () => {
+    isComposing = false;
+    searchClear.hidden = searchInput.value.length === 0;
+    commitSearch();
+  });
+
+  searchInput.addEventListener('input', (e) => {
+    searchClear.hidden = searchInput.value.length === 0;
+    if (isComposing || e.isComposing) {
+      return;
+    }
+    commitSearch();
   });
 
   searchClear.addEventListener('click', () => {
@@ -753,6 +818,11 @@ function wireEvents() {
     state.limit = PAGE_SIZE;
     applyFilters();
     searchInput.focus();
+  });
+
+  document.getElementById('full-pack-select').addEventListener('change', (e) => {
+    state.fullPackId = e.target.value;
+    renderFullPacks();
   });
 
   document.addEventListener('keydown', (e) => {

@@ -229,6 +229,86 @@ async function createPack(langPair, fileName, selectedSongs) {
   };
 }
 
+async function createFullPairArchives(pairId, songsForPair) {
+  const sorted = [...songsForPair].sort((a, b) => cmp(a.id, b.id));
+  const readme = [
+    `SakuraUta Full Lyrics Archive (${pairId}, ${sorted.length} tracks)`,
+    '',
+    'Add the extracted folder to SakuraUta -> Settings -> Library -> Lyrics Folder and click "Save and Index".'
+  ].join('\n');
+
+  const sutaEntries = [{ name: 'README.txt', data: readme }];
+  const lrcEntries = [{ name: 'README.txt', data: readme }];
+
+  for (const song of sorted) {
+    sutaEntries.push({
+      name: `${song.id}.suta`,
+      data: await readFile(path.join(CATALOG_DIR, pairId, 'suta', `${song.id}.suta`))
+    });
+    lrcEntries.push({
+      name: `${song.id}.lrc`,
+      data: await readFile(path.join(CATALOG_DIR, pairId, 'lrc', `${song.id}.lrc`))
+    });
+  }
+
+  const sutaFile = `SakuraUta-All-${pairId}-suta.zip`;
+  const lrcFile = `SakuraUta-All-${pairId}-lrc.zip`;
+  await writeFile(path.join(PACKS_DIR, sutaFile), buildZip(sutaEntries));
+  await writeFile(path.join(PACKS_DIR, lrcFile), buildZip(lrcEntries));
+  const [sutaStat, lrcStat] = await Promise.all([
+    stat(path.join(PACKS_DIR, sutaFile)),
+    stat(path.join(PACKS_DIR, lrcFile))
+  ]);
+
+  return {
+    suta: { fileName: sutaFile, href: `./packs/${sutaFile}`, bytes: sutaStat.size },
+    lrc: { fileName: lrcFile, href: `./packs/${lrcFile}`, bytes: lrcStat.size }
+  };
+}
+
+async function createAllLanguagesArchives(catalog) {
+  const readme = [
+    `SakuraUta Complete Multi-Language Lyrics Archive (${catalog.stats.totalSuta} bundles across ${catalog.stats.languagePairs.length} language pairs)`,
+    '',
+    'Each language pair is placed in its own subfolder (<source>-to-<target>/).',
+    'Select the language folder(s) you want in SakuraUta -> Settings -> Library -> Lyrics Folder.'
+  ].join('\n');
+
+  const sutaEntries = [{ name: 'README.txt', data: readme }];
+  const lrcEntries = [{ name: 'README.txt', data: readme }];
+
+  for (const pairMeta of catalog.stats.languagePairs) {
+    const pairId = pairMeta.id;
+    const songsInPair = catalog.songs
+      .filter((song) => Boolean(song.variants[pairId]))
+      .sort((a, b) => cmp(a.id, b.id));
+    for (const song of songsInPair) {
+      sutaEntries.push({
+        name: `${pairId}/${song.id}.suta`,
+        data: await readFile(path.join(CATALOG_DIR, pairId, 'suta', `${song.id}.suta`))
+      });
+      lrcEntries.push({
+        name: `${pairId}/${song.id}.lrc`,
+        data: await readFile(path.join(CATALOG_DIR, pairId, 'lrc', `${song.id}.lrc`))
+      });
+    }
+  }
+
+  const sutaFile = 'SakuraUta-All-Languages-suta.zip';
+  const lrcFile = 'SakuraUta-All-Languages-lrc.zip';
+  await writeFile(path.join(PACKS_DIR, sutaFile), buildZip(sutaEntries));
+  await writeFile(path.join(PACKS_DIR, lrcFile), buildZip(lrcEntries));
+  const [sutaStat, lrcStat] = await Promise.all([
+    stat(path.join(PACKS_DIR, sutaFile)),
+    stat(path.join(PACKS_DIR, lrcFile))
+  ]);
+
+  return {
+    suta: { fileName: sutaFile, href: `./packs/${sutaFile}`, bytes: sutaStat.size },
+    lrc: { fileName: lrcFile, href: `./packs/${lrcFile}`, bytes: lrcStat.size }
+  };
+}
+
 async function main() {
   if (!existsSync(CATALOG_JSON_PATH)) {
     throw new Error('Run scripts/build-catalog.mjs before build-starter-packs.mjs');
@@ -243,7 +323,39 @@ async function main() {
   const zhPack = await createPack('ja-to-zh-CN', 'SakuraUta-Starter-Pack-zh-CN-25.zip', selected);
   const enPack = await createPack('ja-to-en', 'SakuraUta-Starter-Pack-en-25.zip', selected);
 
+  const majorPairs = ['ja-to-zh-CN', 'ja-to-en', 'ja-to-ko'];
+  const fullPacks = [];
+  for (const pairId of majorPairs) {
+    const pairMeta = catalog.stats.languagePairs.find((p) => p.id === pairId);
+    const songsForPair = catalog.songs.filter((song) => Boolean(song.variants[pairId]));
+    if (!pairMeta || songsForPair.length === 0) continue;
+    const archives = await createFullPairArchives(pairId, songsForPair);
+    fullPacks.push({
+      id: pairId,
+      labelZh: pairMeta.labelZh,
+      labelEn: pairMeta.labelEn,
+      count: songsForPair.length,
+      ...archives
+    });
+    console.log(
+      `✓ Built full ${pairId}: ${archives.suta.fileName} (${(archives.suta.bytes / 1048576).toFixed(2)} MB), ${archives.lrc.fileName} (${(archives.lrc.bytes / 1048576).toFixed(2)} MB)`
+    );
+  }
+
+  const allArchives = await createAllLanguagesArchives(catalog);
+  fullPacks.push({
+    id: 'all',
+    labelZh: '全部 13 语种合集',
+    labelEn: 'All 13 Languages',
+    count: catalog.stats.totalSuta,
+    ...allArchives
+  });
+  console.log(
+    `✓ Built full all: ${allArchives.suta.fileName} (${(allArchives.suta.bytes / 1048576).toFixed(2)} MB), ${allArchives.lrc.fileName} (${(allArchives.lrc.bytes / 1048576).toFixed(2)} MB)`
+  );
+
   catalog.starterPacks = [zhPack, enPack];
+  catalog.fullPacks = fullPacks;
   await writeFile(CATALOG_JSON_PATH, `${JSON.stringify(catalog)}\n`, 'utf8');
 
   console.log(`✓ Built ${zhPack.fileName} (${zhPack.count} tracks, ${(zhPack.bytes / 1024).toFixed(1)} KB)`);

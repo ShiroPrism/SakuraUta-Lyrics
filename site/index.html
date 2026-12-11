@@ -63,6 +63,14 @@
           <div class="starter-packs-label" data-i18n="starterLabel">新手 25 首精选开箱体验包（含双平台外链）：</div>
           <div class="starter-pack-buttons" id="starter-pack-buttons"></div>
         </div>
+        <div class="full-packs" id="full-packs">
+          <div class="starter-packs-label" data-i18n="fullPackLabel">一键下载全部歌曲压缩包（按语种整库打包）：</div>
+          <div class="full-pack-controls">
+            <select id="full-pack-select" aria-label="Full catalog archive scope"></select>
+            <a class="btn btn-outline btn-sm" id="full-pack-dl-lrc" download>—</a>
+            <a class="btn btn-brand btn-sm" id="full-pack-dl-suta" download>—</a>
+          </div>
+        </div>
       </section>
 
       <section class="controls-card" aria-label="Search and filter">
@@ -74,10 +82,11 @@
             </svg>
             <input
               id="search-input"
-              type="search"
+              type="text"
+              inputmode="search"
               autocomplete="off"
               spellcheck="false"
-              placeholder="搜索歌名或歌手（按 / 聚焦）…"
+              placeholder="搜索歌名或歌手（按 / 聚焦，支持平/片假名混搜）…"
               data-i18n-placeholder="searchPlaceholder"
             />
             <button type="button" class="search-clear" id="search-clear" hidden aria-label="Clear">×</button>
