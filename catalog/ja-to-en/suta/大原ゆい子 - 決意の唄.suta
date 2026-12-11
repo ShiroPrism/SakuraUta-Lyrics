@@ -1,0 +1,1100 @@
+{
+  "schema": "sakurauta.lyric-study-bundle",
+  "formatVersion": 1,
+  "audioSources": {
+    "netease": [
+      "https://music.163.com/song?id=3406947013"
+    ],
+    "youtube": [
+      "https://www.youtube.com/watch?v=NvaiTxBEnh0"
+    ]
+  },
+  "lrc": [
+    "[00:00.00]作词 : 大原ゆい子",
+    "[00:01.00]作曲 : 大原ゆい子",
+    "[00:02.00]编曲 : MANYO",
+    "[00:12.55]新たな旅振り向かずに執念の道歩いていく",
+    "[00:12.55]A new journey—never looking back, I'll walk this path of resolve",
+    "[00:24.81]後ろ髪に託す想い",
+    "[00:24.81]Feelings entrusted to my trailing hair",
+    "[00:30.48]信じていて2人の未来",
+    "[00:30.48]Keep believing in our future",
+    "[00:36.95]あなたを失うこと以外怖くない",
+    "[00:36.95]Nothing scares me except losing you",
+    "[00:48.55]愛するすべてを護れるように強くなる",
+    "[00:48.55]I'll grow strong enough to protect everything I love",
+    "[00:56.94]私は私に負けない",
+    "[00:56.94]I won't lose to myself",
+    "[01:01.15]あなたに相応しい私になって",
+    "[01:01.15]I'll become someone worthy of you",
+    "[01:07.29]隣で生きたい",
+    "[01:07.29]I want to live by your side",
+    "[01:09.76]それまで待っていてほしい",
+    "[01:09.76]Please wait for me until then",
+    "[01:29.18]どれくらい時間が経とうとも忘れたりしない",
+    "[01:29.18]No matter how much time passes, I'll never forget",
+    "[01:41.50]あなたと過ごした日々だけが光るから",
+    "[01:41.50]Because only the days I spent with you shine bright",
+    "[02:11.52]曲げない",
+    "[02:11.52]I won't bend",
+    "[02:13.00]逃げない",
+    "[02:13.00]I won't run",
+    "[02:14.45]小さな手の温もり攫って誓ったもの",
+    "[02:14.45]What I swore, taking the warmth of those small hands with me",
+    "[02:23.76]愛するあなたを護れるのは私でありたい",
+    "[02:23.76]I want to be the one who can protect the you I love",
+    "[02:32.42]それまで待っていてほしい",
+    "[02:32.42]Please wait for me until then",
+    "[02:41.49]同じ願いをあなたも持っているなら",
+    "[02:41.49]If you hold that same wish too",
+    "[02:53.84]今はさよなら",
+    "[02:53.84]For now, goodbye",
+    "[02:59.54]また会う時まで",
+    "[02:59.54]Until we meet again",
+    "[03:05.95]私はまだ強くなるよ",
+    "[03:05.95]I'll grow even stronger",
+    "[03:12.41]離れ離れ",
+    "[03:12.41]Far apart",
+    "[03:15.43]我も忘れ",
+    "[03:15.43]Losing even myself",
+    "[03:18.56]それでもきっと光のように胸に積もる雪を溶かす",
+    "[03:18.56]Even so, like light, it's sure to melt the snow piled in my heart",
+    "[03:30.75]あなたの顔思い出して",
+    "[03:30.75]Remembering your face"
+  ],
+  "grammar": {
+    "blocks": [
+      {
+        "blockId": "b_01",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_001",
+          "l_002",
+          "l_003",
+          "l_004"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_01"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_02",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_005",
+          "l_006",
+          "l_007",
+          "l_008",
+          "l_009"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_02"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_03",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_010",
+          "l_011"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_03"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_04",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_012",
+          "l_013",
+          "l_014",
+          "l_015",
+          "l_016"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_04"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_05",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_017",
+          "l_018",
+          "l_019",
+          "l_020"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_05"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_06",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_021",
+          "l_022",
+          "l_023",
+          "l_024"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_06"
+            }
+          ]
+        }
+      }
+    ],
+    "extensions": {
+      "excludedRepetitions": [
+        {
+          "reason": "Spurious cross-line suffix bleed: 'たい' from two different verbs ('生きたい' in l_008 and 'でありたい' in l_015) accidentally precedes the repeated line 'それまで待っていてほしい' (l_009 and l_016).",
+          "repetitionId": "rep_95523a78b89e70de"
+        }
+      ],
+      "learnerLanguage": "en"
+    },
+    "grammarNotes": [
+      {
+        "confidence": 0.94,
+        "explanation": "'歩いていく' combines the te-form of '歩く' with auxiliary 'いく' to express an action continuing forward from the present into the future.",
+        "labels": [
+          {
+            "key": "directional_auxiliary",
+            "namespace": "aspect"
+          }
+        ],
+        "noteId": "gn_b01_teiku",
+        "scope": {
+          "blockIds": [
+            "b_01"
+          ],
+          "occurrenceIds": [
+            "po_b01_journey_1"
+          ],
+          "phraseId": "p_b01_journey"
+        }
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Potential verb '護れる' followed by 'ように' states the goal or standard the speaker aims to reach by growing stronger.",
+        "labels": [
+          {
+            "key": "purpose",
+            "namespace": "syntax"
+          }
+        ],
+        "noteId": "gn_b02_youni",
+        "scope": {
+          "blockIds": [
+            "b_02"
+          ],
+          "occurrenceIds": [
+            "po_b02_strong_1"
+          ],
+          "phraseId": "p_b02_strong"
+        }
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "Volitional form + 'とも' ('経とうとも') means 'no matter how much [time] passes', and '忘れたりしない' uses '〜たりしない' for emphatic negation.",
+        "labels": [
+          {
+            "key": "concessive",
+            "namespace": "syntax"
+          }
+        ],
+        "noteId": "gn_b03_toutomo",
+        "scope": {
+          "blockIds": [
+            "b_03"
+          ],
+          "occurrenceIds": [
+            "po_b03_forget_1"
+          ],
+          "phraseId": "p_b03_forget"
+        }
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "'護れるのは私でありたい' uses a cleft-like '〜のは〜でありたい' structure to spotlight 'me' as the desired protector.",
+        "labels": [
+          {
+            "key": "cleft_focus",
+            "namespace": "syntax"
+          }
+        ],
+        "noteId": "gn_b04_cleft",
+        "scope": {
+          "blockIds": [
+            "b_04"
+          ],
+          "occurrenceIds": [
+            "po_b04_protect_1"
+          ],
+          "phraseId": "p_b04_protect"
+        }
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Post-posing 'あなたの顔思い出して' after '雪を溶かす' places the emotional trigger—remembering your face—at the very end of the song for lingering resonance.",
+        "labels": [
+          {
+            "key": "inversion",
+            "namespace": "syntax"
+          }
+        ],
+        "noteId": "gn_b06_inversion",
+        "scope": {
+          "blockIds": [
+            "b_06"
+          ],
+          "occurrenceIds": [
+            "po_b06_melt_1"
+          ],
+          "phraseId": "p_b06_melt"
+        }
+      }
+    ],
+    "meaningUnits": [
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_01",
+        "occurrences": [
+          {
+            "blockId": "b_01",
+            "occurrenceId": "muo_b_01",
+            "sourceSegments": [
+              {
+                "end": 19,
+                "lineId": "l_001",
+                "start": 0
+              },
+              {
+                "end": 8,
+                "lineId": "l_002",
+                "start": 0
+              },
+              {
+                "end": 10,
+                "lineId": "l_003",
+                "start": 0
+              },
+              {
+                "end": 14,
+                "lineId": "l_004",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "On a new journey, I walk this path of resolve without looking back, entrusting my feelings to my trailing hair; keep believing in our future, for nothing scares me except losing you."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_02",
+        "occurrences": [
+          {
+            "blockId": "b_02",
+            "occurrenceId": "muo_b_02",
+            "sourceSegments": [
+              {
+                "end": 17,
+                "lineId": "l_005",
+                "start": 0
+              },
+              {
+                "end": 8,
+                "lineId": "l_006",
+                "start": 0
+              },
+              {
+                "end": 13,
+                "lineId": "l_007",
+                "start": 0
+              },
+              {
+                "end": 6,
+                "lineId": "l_008",
+                "start": 0
+              },
+              {
+                "end": 12,
+                "lineId": "l_009",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "I'll grow strong enough to protect everything I love and won't lose to myself; I'll become someone worthy of you so I can live by your side, so please wait for me until then."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_03",
+        "occurrences": [
+          {
+            "blockId": "b_03",
+            "occurrenceId": "muo_b_03",
+            "sourceSegments": [
+              {
+                "end": 20,
+                "lineId": "l_010",
+                "start": 0
+              },
+              {
+                "end": 17,
+                "lineId": "l_011",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "No matter how much time passes, I'll never forget, because only the days I spent with you shine bright."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_04",
+        "occurrences": [
+          {
+            "blockId": "b_04",
+            "occurrenceId": "muo_b_04",
+            "sourceSegments": [
+              {
+                "end": 4,
+                "lineId": "l_012",
+                "start": 0
+              },
+              {
+                "end": 4,
+                "lineId": "l_013",
+                "start": 0
+              },
+              {
+                "end": 16,
+                "lineId": "l_014",
+                "start": 0
+              },
+              {
+                "end": 18,
+                "lineId": "l_015",
+                "start": 0
+              },
+              {
+                "end": 12,
+                "lineId": "l_016",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "I won't bend and I won't run—that is what I swore, taking the warmth of those small hands with me; I want to be the one who can protect the you I love, so please wait for me until then."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_05",
+        "occurrences": [
+          {
+            "blockId": "b_05",
+            "occurrenceId": "muo_b_05",
+            "sourceSegments": [
+              {
+                "end": 16,
+                "lineId": "l_017",
+                "start": 0
+              },
+              {
+                "end": 6,
+                "lineId": "l_018",
+                "start": 0
+              },
+              {
+                "end": 7,
+                "lineId": "l_019",
+                "start": 0
+              },
+              {
+                "end": 9,
+                "lineId": "l_020",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "If you hold that same wish too, then for now, goodbye until we meet again—I'll grow even stronger."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_06",
+        "occurrences": [
+          {
+            "blockId": "b_06",
+            "occurrenceId": "muo_b_06",
+            "sourceSegments": [
+              {
+                "end": 4,
+                "lineId": "l_021",
+                "start": 0
+              },
+              {
+                "end": 4,
+                "lineId": "l_022",
+                "start": 0
+              },
+              {
+                "end": 22,
+                "lineId": "l_023",
+                "start": 0
+              },
+              {
+                "end": 10,
+                "lineId": "l_024",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "Even far apart and losing even myself, remembering your face is sure to melt the snow piled in my heart like light."
+      }
+    ],
+    "phrases": [
+      {
+        "confidence": 0.94,
+        "explanation": "Combines the noun phrase '新たな旅' (new journey), negative adverbial '振り向かずに' (without looking back), and '歩いていく' (keep walking forward into the future) to express unwavering determination.",
+        "gloss": "A new journey—never looking back, I'll walk this path of resolve",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "adverbial_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_01",
+            "occurrenceId": "po_b01_journey_1",
+            "sourceSegments": [
+              {
+                "end": 19,
+                "lineId": "l_001",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b01_journey",
+        "role": "theme",
+        "surface": "新たな旅振り向かずに執念の道歩いていく"
+      },
+      {
+        "confidence": 0.9,
+        "explanation": "Noun-modifying clause '後ろ髪に託す' (entrusted to my trailing hair) modifies '想い' (feelings), evoking lingering attachment left behind.",
+        "gloss": "Feelings entrusted to my trailing hair",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "relative_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_01",
+            "occurrenceId": "po_b01_hair_1",
+            "sourceSegments": [
+              {
+                "end": 8,
+                "lineId": "l_002",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b01_hair",
+        "role": "motif",
+        "surface": "後ろ髪に託す想い"
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "Inverted imperative '信じていて' (keep believing) is placed before its object '2人の未来' (the future for the two of us).",
+        "gloss": "Keep believing in our future",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "inversion",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_01",
+            "occurrenceId": "po_b01_believe_1",
+            "sourceSegments": [
+              {
+                "end": 10,
+                "lineId": "l_003",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b01_believe",
+        "role": "appeal",
+        "surface": "信じていて2人の未来"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Nominalizer 'こと' turns 'あなたを失う' (losing you) into a noun phrase before '以外' (except), paired with '怖くない' (not afraid) to show total fearlessness.",
+        "gloss": "Nothing scares me except losing you",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "nominalization",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_01",
+            "occurrenceId": "po_b01_fear_1",
+            "sourceSegments": [
+              {
+                "end": 14,
+                "lineId": "l_004",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b01_fear",
+        "role": "focus",
+        "surface": "あなたを失うこと以外怖くない"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Purpose clause '護れるように' (so that I can protect, using potential '護れる') modifies '強くなる' (become strong).",
+        "gloss": "I'll grow strong enough to protect everything I love",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "purpose_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_02",
+            "occurrenceId": "po_b02_strong_1",
+            "sourceSegments": [
+              {
+                "end": 17,
+                "lineId": "l_005",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b02_strong",
+        "role": "theme",
+        "surface": "愛するすべてを護れるように強くなる"
+      },
+      {
+        "confidence": 0.96,
+        "explanation": "Repeating '私' with 'は' and 'に' frames an inner struggle where the speaker refuses to yield to her own weakness.",
+        "gloss": "I won't lose to myself",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "repetition",
+            "namespace": "rhetoric"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_02",
+            "occurrenceId": "po_b02_myself_1",
+            "sourceSegments": [
+              {
+                "end": 8,
+                "lineId": "l_006",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b02_myself",
+        "role": "focus",
+        "surface": "私は私に負けない"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Cross-line enjambment joined by conjunctive 'なって' (te-form of 'なる'), leading from becoming 'あなたに相応しい私' (someone worthy of you) into the wish '隣で生きたい' (want to live by your side).",
+        "gloss": "I'll become someone worthy of you and live by your side",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "enjambment",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_02",
+            "occurrenceId": "po_b02_worthy_1",
+            "sourceSegments": [
+              {
+                "end": 13,
+                "lineId": "l_007",
+                "start": 0
+              },
+              {
+                "end": 6,
+                "lineId": "l_008",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b02_worthy",
+        "role": "desire",
+        "surface": "あなたに相応しい私になって隣で生きたい"
+      },
+      {
+        "confidence": 0.96,
+        "explanation": "Continuous '待っていて' combined with 'ほしい' expresses a heartfelt request for the listener to wait until the speaker returns.",
+        "gloss": "Please wait for me until then",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "desiderative",
+            "namespace": "modality"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_02",
+            "occurrenceId": "po_wait_1",
+            "sourceSegments": [
+              {
+                "end": 12,
+                "lineId": "l_009",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "blockId": "b_04",
+            "occurrenceId": "po_wait_2",
+            "sourceSegments": [
+              {
+                "end": 12,
+                "lineId": "l_016",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_wait",
+        "role": "appeal",
+        "surface": "それまで待っていてほしい"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Concessive volitional '経とうとも' (no matter how much passes) pairs with emphatic negative '忘れたりしない' (will certainly not forget).",
+        "gloss": "No matter how much time passes, I'll never forget",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "concessive",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_03",
+            "occurrenceId": "po_b03_forget_1",
+            "sourceSegments": [
+              {
+                "end": 20,
+                "lineId": "l_010",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b03_forget",
+        "role": "vow",
+        "surface": "どれくらい時間が経とうとも忘れたりしない"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Limiting particle 'だけ' (only) and causal 'から' (because) explain why those memories will never fade.",
+        "gloss": "Because only the days I spent with you shine bright",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "causal_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_03",
+            "occurrenceId": "po_b03_days_1",
+            "sourceSegments": [
+              {
+                "end": 17,
+                "lineId": "l_011",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b03_days",
+        "role": "reason",
+        "surface": "あなたと過ごした日々だけが光るから"
+      },
+      {
+        "confidence": 0.96,
+        "explanation": "Short negative verb '曲げない' (will not bend) delivers a crisp, resolute declaration.",
+        "gloss": "I won't bend",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "parallelism",
+            "namespace": "rhetoric"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_04",
+            "occurrenceId": "po_b04_bend_1",
+            "sourceSegments": [
+              {
+                "end": 4,
+                "lineId": "l_012",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b04_bend",
+        "role": "vow",
+        "surface": "曲げない"
+      },
+      {
+        "confidence": 0.96,
+        "explanation": "Parallel short negative verb '逃げない' (will not run away) reinforces '曲げない'.",
+        "gloss": "I won't run",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "parallelism",
+            "namespace": "rhetoric"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_04",
+            "occurrenceId": "po_b04_run_1",
+            "sourceSegments": [
+              {
+                "end": 4,
+                "lineId": "l_013",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b04_run",
+        "role": "vow",
+        "surface": "逃げない"
+      },
+      {
+        "confidence": 0.92,
+        "explanation": "Conjunctive '攫って' (taking away with oneself) connects the sensory memory '小さな手の温もり' to '誓ったもの' (what I swore).",
+        "gloss": "What I swore, taking the warmth of those small hands with me",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "relative_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_04",
+            "occurrenceId": "po_b04_vow_1",
+            "sourceSegments": [
+              {
+                "end": 16,
+                "lineId": "l_014",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b04_vow",
+        "role": "motif",
+        "surface": "小さな手の温もり攫って誓ったもの"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Nominalizer 'の' frames '護れるのは' (the one who can protect) as the topic, followed by '私でありたい' (I want it to be me).",
+        "gloss": "I want to be the one who can protect the you I love",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "cleft_focus",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_04",
+            "occurrenceId": "po_b04_protect_1",
+            "sourceSegments": [
+              {
+                "end": 18,
+                "lineId": "l_015",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b04_protect",
+        "role": "desire",
+        "surface": "愛するあなたを護れるのは私でありたい"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Conditional 'なら' (if you hold that same wish too) sets the premise for the temporary parting '今はさよなら' and time limit 'また会う時まで'.",
+        "gloss": "If you hold that same wish too, then for now, goodbye until we meet again",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "conditional",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_05",
+            "occurrenceId": "po_b05_farewell_1",
+            "sourceSegments": [
+              {
+                "end": 16,
+                "lineId": "l_017",
+                "start": 0
+              },
+              {
+                "end": 6,
+                "lineId": "l_018",
+                "start": 0
+              },
+              {
+                "end": 7,
+                "lineId": "l_019",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b05_farewell",
+        "role": "farewell",
+        "surface": "同じ願いをあなたも持っているなら今はさよならまた会う時まで"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Adverb 'まだ' (still/even more) with '強くなる' and sentence-final 'よ' conveys gentle reassurance of continued growth.",
+        "gloss": "I'll grow even stronger",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "assertion",
+            "namespace": "modality"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_05",
+            "occurrenceId": "po_b05_stronger_1",
+            "sourceSegments": [
+              {
+                "end": 9,
+                "lineId": "l_020",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b05_stronger",
+        "role": "vow",
+        "surface": "私はまだ強くなるよ"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Reduplicated expression '離れ離れ' (far apart) establishes the physical distance between speaker and listener.",
+        "gloss": "Far apart",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "reduplication",
+            "namespace": "lexicon"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_06",
+            "occurrenceId": "po_b06_apart_1",
+            "sourceSegments": [
+              {
+                "end": 4,
+                "lineId": "l_021",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b06_apart",
+        "role": "scene",
+        "surface": "離れ離れ"
+      },
+      {
+        "confidence": 0.92,
+        "explanation": "Idiomatic '我を忘れる' (to forget/lose oneself) in continuative stem form '忘れ' depicts single-minded absorption or hardship.",
+        "gloss": "Losing even myself",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "idiom",
+            "namespace": "lexicon"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_06",
+            "occurrenceId": "po_b06_lost_1",
+            "sourceSegments": [
+              {
+                "end": 4,
+                "lineId": "l_022",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b06_lost",
+        "role": "state",
+        "surface": "我も忘れ"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Concessive 'それでも' (even so) and 'きっと' (surely) introduce the metaphor '光のように胸に積もる雪を溶かす' (melts the snow piled in my heart like light), driven by the post-posed te-form 'あなたの顔思い出して' (remembering your face).",
+        "gloss": "Even so, like light, remembering your face is sure to melt the snow piled in my heart",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "inversion",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_06",
+            "occurrenceId": "po_b06_melt_1",
+            "sourceSegments": [
+              {
+                "end": 22,
+                "lineId": "l_023",
+                "start": 0
+              },
+              {
+                "end": 10,
+                "lineId": "l_024",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b06_melt",
+        "role": "resolution",
+        "surface": "それでもきっと光のように胸に積もる雪を溶かすあなたの顔思い出して"
+      }
+    ],
+    "relations": [
+      {
+        "confidence": 0.94,
+        "explanation": "The causal 'から' clause in l_011 explains why the speaker will never forget regardless of passing time in l_010.",
+        "fromPhraseId": "p_b03_days",
+        "labels": [
+          {
+            "key": "cause_effect",
+            "namespace": "discourse"
+          }
+        ],
+        "relationId": "rel_b03_reason",
+        "toPhraseId": "p_b03_forget",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Two terse negative declarations ('I won't bend' / 'I won't run') pair together to intensify the vow.",
+        "fromPhraseId": "p_b04_bend",
+        "labels": [
+          {
+            "key": "parallelism",
+            "namespace": "rhetoric"
+          }
+        ],
+        "relationId": "rel_b04_parallel",
+        "toPhraseId": "p_b04_run",
+        "type": "discourse_link"
+      }
+    ],
+    "repetitionGroups": [],
+    "schema": "sakurauta.lyrics-grammar-analysis",
+    "schemaVersion": 4,
+    "source": {
+      "contentHash": "sha256:f923595fda6e760614b68fd253fa04932628ba610be491819eb64bf335227fee",
+      "lineCount": 24,
+      "sourceLanguages": [
+        "ja"
+      ]
+    },
+    "uncertainties": []
+  }
+}

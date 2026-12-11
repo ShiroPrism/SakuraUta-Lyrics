@@ -1,0 +1,1181 @@
+{
+  "schema": "sakurauta.lyric-study-bundle",
+  "formatVersion": 1,
+  "audioSources": {
+    "netease": [
+      "https://music.163.com/song?id=3438929048"
+    ],
+    "youtube": [
+      "https://www.youtube.com/watch?v=GHXOutwjqyw"
+    ]
+  },
+  "lrc": [
+    "[00:00.00]作词 : 大原ゆい子",
+    "[00:01.00]作曲 : 大原ゆい子",
+    "[00:02.00]编曲 : MANYO",
+    "[00:06.78]遠く冷たく空に輝くのは",
+    "[00:06.78]What shines cold and distant in the sky",
+    "[00:18.00]いつの日にか消えた世界",
+    "[00:18.00]is a world that vanished one day.",
+    "[00:29.10]なぜ この身燃やして尽きてく",
+    "[00:29.10]Why does it burn itself out and fade,",
+    "[00:40.27]人の世も星のように",
+    "[00:40.27]this mortal world, just like the stars?",
+    "[00:51.49]たとえ今が美しい光でも",
+    "[00:51.49]Even if now is a radiant light,",
+    "[01:01.94]どこへ向かう この先には",
+    "[01:01.94]where are we headed? Up ahead,",
+    "[01:13.10]何か残して行けるの",
+    "[01:13.10]can we leave anything behind?",
+    "[01:36.10]愛も夢も空に輝く星",
+    "[01:36.10]Love and dreams are stars shining in the sky;",
+    "[01:47.27]途切れぬように僕ら灯す",
+    "[01:47.27]we keep them lit so they won't go out.",
+    "[01:58.47]塞ぎ込み 嘆きの日々でも",
+    "[01:58.47]Even through days of gloom and grief,",
+    "[02:09.25]降り注ぎ身をさす光",
+    "[02:09.25]light pours down, piercing us through.",
+    "[02:20.84]たとえ今が暗闇の麓でも",
+    "[02:20.84]Even if we're at the foot of the dark,",
+    "[02:31.31]絶えず全て照らしてゆくもの",
+    "[02:31.31]it's what keeps shining on everything.",
+    "[02:42.28]遮るものは この心",
+    "[02:42.28]What stands in the way is this very heart.",
+    "[03:16.64]決別した魂の行き場を",
+    "[03:16.64]Where a parted soul goes from here,",
+    "[03:27.41]知りたいと願う",
+    "[03:27.41]I wish to know.",
+    "[03:38.92]たとえ誰か この心癒しても",
+    "[03:38.92]Even if someone should heal this heart,",
+    "[03:49.39]光るまえに 戻れないから",
+    "[03:49.39]there's no going back to before it shone.",
+    "[04:00.52]いつか消えた僕たちの星は",
+    "[04:00.52]Our star that vanished one day",
+    "[04:11.74]遠く 遠く 果てへ",
+    "[04:11.74]far, far off toward the farthest end."
+  ],
+  "grammar": {
+    "blocks": [
+      {
+        "blockId": "b_01",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_001",
+          "l_002"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_01"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_02",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_003",
+          "l_004"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_02"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_03",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_005",
+          "l_006",
+          "l_007"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_03"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_04",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_008",
+          "l_009"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_04"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_05",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_010",
+          "l_011"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_05"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_06",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_012",
+          "l_013"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_06"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_07",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_014",
+          "l_015",
+          "l_016"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_07"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_08",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_017",
+          "l_018"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_08"
+            }
+          ]
+        }
+      },
+      {
+        "blockId": "b_09",
+        "confidence": 0.95,
+        "labels": [],
+        "lineIds": [
+          "l_019",
+          "l_020"
+        ],
+        "meaning": {
+          "parts": [
+            {
+              "meaningUnitOccurrenceId": "muo_b_09"
+            }
+          ]
+        }
+      }
+    ],
+    "extensions": {
+      "learnerLanguage": "en"
+    },
+    "grammarNotes": [
+      {
+        "confidence": 0.95,
+        "explanation": "The song uses たとえ〜でも / たとえ〜ても ('even if...') three times as a structural refrain to test present brightness, present darkness, and future healing against enduring change.",
+        "labels": [
+          {
+            "key": "parallelism",
+            "namespace": "discourse"
+          }
+        ],
+        "noteId": "gn_concessive_motif",
+        "scope": {
+          "blockIds": [
+            "b_03",
+            "b_06",
+            "b_08"
+          ]
+        }
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "途切れぬように uses the classical negative ぬ instead of ない, lending a lyrical, timeless register to the vow to keep the stars lit.",
+        "labels": [
+          {
+            "key": "literary",
+            "namespace": "register"
+          }
+        ],
+        "noteId": "gn_b04_classical_nu",
+        "scope": {
+          "blockIds": [
+            "b_04"
+          ],
+          "occurrenceIds": [
+            "po_b04_keep_lit_1"
+          ],
+          "phraseId": "p_b04_keep_lit"
+        }
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Ending on particle へ without a verb leaves the star's onward journey lingering in open space.",
+        "labels": [
+          {
+            "key": "ellipsis",
+            "namespace": "syntax"
+          }
+        ],
+        "noteId": "gn_b09_verb_ellipsis",
+        "scope": {
+          "blockIds": [
+            "b_09"
+          ],
+          "occurrenceIds": [
+            "po_b09_farthest_end_1"
+          ],
+          "phraseId": "p_b09_farthest_end"
+        }
+      }
+    ],
+    "meaningUnits": [
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_01",
+        "occurrences": [
+          {
+            "blockId": "b_01",
+            "occurrenceId": "muo_b_01",
+            "sourceSegments": [
+              {
+                "end": 11,
+                "lineId": "l_001",
+                "start": 0
+              },
+              {
+                "end": 11,
+                "lineId": "l_002",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "What shines cold and distant in the sky is a world that vanished one day."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_02",
+        "occurrences": [
+          {
+            "blockId": "b_02",
+            "occurrenceId": "muo_b_02",
+            "sourceSegments": [
+              {
+                "end": 14,
+                "lineId": "l_003",
+                "start": 0
+              },
+              {
+                "end": 9,
+                "lineId": "l_004",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "Why does this mortal world burn itself out and fade, just like the stars?"
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_03",
+        "occurrences": [
+          {
+            "blockId": "b_03",
+            "occurrenceId": "muo_b_03",
+            "sourceSegments": [
+              {
+                "end": 11,
+                "lineId": "l_005",
+                "start": 0
+              },
+              {
+                "end": 12,
+                "lineId": "l_006",
+                "start": 0
+              },
+              {
+                "end": 9,
+                "lineId": "l_007",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "Even if now is a radiant light, where are we headed, and can we leave anything behind up ahead?"
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_04",
+        "occurrences": [
+          {
+            "blockId": "b_04",
+            "occurrenceId": "muo_b_04",
+            "sourceSegments": [
+              {
+                "end": 9,
+                "lineId": "l_008",
+                "start": 0
+              },
+              {
+                "end": 11,
+                "lineId": "l_009",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "Love and dreams are stars shining in the sky, and we keep them lit so they won't go out."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_05",
+        "occurrences": [
+          {
+            "blockId": "b_05",
+            "occurrenceId": "muo_b_05",
+            "sourceSegments": [
+              {
+                "end": 12,
+                "lineId": "l_010",
+                "start": 0
+              },
+              {
+                "end": 9,
+                "lineId": "l_011",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "Even through days of gloom and grief, light pours down, piercing us through."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_06",
+        "occurrences": [
+          {
+            "blockId": "b_06",
+            "occurrenceId": "muo_b_06",
+            "sourceSegments": [
+              {
+                "end": 11,
+                "lineId": "l_012",
+                "start": 0
+              },
+              {
+                "end": 13,
+                "lineId": "l_013",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "Even if we're at the foot of the dark, it's what keeps shining on everything."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_07",
+        "occurrences": [
+          {
+            "blockId": "b_07",
+            "occurrenceId": "muo_b_07",
+            "sourceSegments": [
+              {
+                "end": 9,
+                "lineId": "l_014",
+                "start": 0
+              },
+              {
+                "end": 10,
+                "lineId": "l_015",
+                "start": 0
+              },
+              {
+                "end": 7,
+                "lineId": "l_016",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "What stands in the way is this very heart; I wish to know where a parted soul goes from here."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_08",
+        "occurrences": [
+          {
+            "blockId": "b_08",
+            "occurrenceId": "muo_b_08",
+            "sourceSegments": [
+              {
+                "end": 13,
+                "lineId": "l_017",
+                "start": 0
+              },
+              {
+                "end": 12,
+                "lineId": "l_018",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "Even if someone should heal this heart, there's no going back to before it shone."
+      },
+      {
+        "confidence": 0.95,
+        "labels": [],
+        "meaningUnitId": "mu_b_09",
+        "occurrences": [
+          {
+            "blockId": "b_09",
+            "occurrenceId": "muo_b_09",
+            "sourceSegments": [
+              {
+                "end": 12,
+                "lineId": "l_019",
+                "start": 0
+              },
+              {
+                "end": 9,
+                "lineId": "l_020",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "text": "Our star that vanished one day goes far, far off toward the farthest end."
+      }
+    ],
+    "phrases": [
+      {
+        "confidence": 0.95,
+        "explanation": "The nominalizer の turns the clause 遠く冷たく空に輝く into a noun-like topic ('what shines far and cold in the sky').",
+        "gloss": "what shines cold and distant in the sky",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "nominalization",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_01",
+            "occurrenceId": "po_b01_shining_1",
+            "sourceSegments": [
+              {
+                "end": 11,
+                "lineId": "l_001",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b01_shining",
+        "role": "topic",
+        "surface": "遠く冷たく空に輝くのは"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Past-tense verb 消えた modifies 世界 ('a world that vanished'), with いつの日にか ('one day / someday') marking an unspecified past time.",
+        "gloss": "a world that vanished one day",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "relative_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_01",
+            "occurrenceId": "po_b01_vanished_world_1",
+            "sourceSegments": [
+              {
+                "end": 11,
+                "lineId": "l_002",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b01_vanished_world",
+        "role": "predicate",
+        "surface": "いつの日にか消えた世界"
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "尽きてく contracts 尽きていく, expressing a gradual fading away after burning oneself out (この身燃やして).",
+        "gloss": "burning itself out and fading",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "auxiliary_contraction",
+            "namespace": "morphology"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_02",
+            "occurrenceId": "po_b02_burn_out_1",
+            "sourceSegments": [
+              {
+                "end": 14,
+                "lineId": "l_003",
+                "start": 3
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b02_burn_out",
+        "role": "modifier",
+        "surface": "この身燃やして尽きてく"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "人の世も ('the human/mortal world too') is compared via のように ('just like') to 星 ('the stars').",
+        "gloss": "this mortal world, just like the stars",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "simile",
+            "namespace": "discourse"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_02",
+            "occurrenceId": "po_b02_mortal_world_1",
+            "sourceSegments": [
+              {
+                "end": 9,
+                "lineId": "l_004",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b02_mortal_world",
+        "role": "subject",
+        "surface": "人の世も星のように"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "たとえ〜でも introduces a concessive condition ('even if now is a radiant light').",
+        "gloss": "even if now is a radiant light",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "concessive",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_03",
+            "occurrenceId": "po_b03_even_if_light_1",
+            "sourceSegments": [
+              {
+                "end": 11,
+                "lineId": "l_005",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b03_even_if_light",
+        "role": "concession",
+        "surface": "たとえ今が美しい光でも"
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "どこへ向かう asks 'where are we headed?' without a sentence-final question particle, creating an inward, reflective tone.",
+        "gloss": "where are we headed",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "interrogative",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_03",
+            "occurrenceId": "po_b03_where_headed_1",
+            "sourceSegments": [
+              {
+                "end": 6,
+                "lineId": "l_006",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b03_where_headed",
+        "role": "question",
+        "surface": "どこへ向かう"
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "残して行ける combines potential 行ける with 〜ていく ('be able to leave behind going forward'), softened by explanatory の.",
+        "gloss": "can we leave anything behind up ahead",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "potential_explanatory",
+            "namespace": "modality"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_03",
+            "occurrenceId": "po_b03_leave_behind_1",
+            "sourceSegments": [
+              {
+                "end": 12,
+                "lineId": "l_006",
+                "start": 7
+              },
+              {
+                "end": 9,
+                "lineId": "l_007",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b03_leave_behind",
+        "role": "question",
+        "surface": "この先には何か残して行けるの"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "も〜も pairs 愛 and 夢 ('both love and dreams') as stars shining in the sky, with the copula omitted at line end.",
+        "gloss": "love and dreams are stars shining in the sky",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "parallel_particles",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_04",
+            "occurrenceId": "po_b04_love_dreams_1",
+            "sourceSegments": [
+              {
+                "end": 9,
+                "lineId": "l_008",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b04_love_dreams",
+        "role": "statement",
+        "surface": "愛も夢も空に輝く星"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "途切れぬように uses the literary negative auxiliary ぬ + ように ('so that they won't go out'), followed by 僕ら灯す ('we light/keep them lit').",
+        "gloss": "we keep them lit so they won't go out",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "purpose_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_04",
+            "occurrenceId": "po_b04_keep_lit_1",
+            "sourceSegments": [
+              {
+                "end": 11,
+                "lineId": "l_009",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b04_keep_lit",
+        "role": "action",
+        "surface": "途切れぬように僕ら灯す"
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "Continuative verb stem 塞ぎ込み ('closing up / feeling gloomy') pairs with 嘆きの日々でも ('even through days of grief').",
+        "gloss": "even through days of gloom and grief",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "concessive",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_05",
+            "occurrenceId": "po_b05_gloomy_days_1",
+            "sourceSegments": [
+              {
+                "end": 12,
+                "lineId": "l_010",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b05_gloomy_days",
+        "role": "concession",
+        "surface": "塞ぎ込み 嘆きの日々でも"
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "Continuative 降り注ぎ ('pouring down') and 身をさす ('piercing the body') both modify 光 ('light').",
+        "gloss": "light pouring down, piercing us through",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "relative_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_05",
+            "occurrenceId": "po_b05_piercing_light_1",
+            "sourceSegments": [
+              {
+                "end": 9,
+                "lineId": "l_011",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b05_piercing_light",
+        "role": "focus",
+        "surface": "降り注ぎ身をさす光"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "暗闇の麓 ('the foot of the dark') treats darkness like a looming mountain, framed by concessive たとえ〜でも.",
+        "gloss": "even if we're at the foot of the dark",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "metaphor",
+            "namespace": "discourse"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_06",
+            "occurrenceId": "po_b06_foot_of_dark_1",
+            "sourceSegments": [
+              {
+                "end": 11,
+                "lineId": "l_012",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b06_foot_of_dark",
+        "role": "concession",
+        "surface": "たとえ今が暗闇の麓でも"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "絶えず ('unceasingly') + 照らしてゆく ('keeps shining onward') modifies もの ('something that...').",
+        "gloss": "what keeps shining on everything",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "nominalization",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_06",
+            "occurrenceId": "po_b06_illuminate_all_1",
+            "sourceSegments": [
+              {
+                "end": 13,
+                "lineId": "l_013",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b06_illuminate_all",
+        "role": "predicate",
+        "surface": "絶えず全て照らしてゆくもの"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "遮るもの ('what blocks the way') is marked as topic by は and identified with この心 ('this heart').",
+        "gloss": "what stands in the way is this very heart",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "topic_focus",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_07",
+            "occurrenceId": "po_b07_this_heart_1",
+            "sourceSegments": [
+              {
+                "end": 9,
+                "lineId": "l_014",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b07_this_heart",
+        "role": "statement",
+        "surface": "遮るものは この心"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Direct object 決別した魂の行き場を ('where a parted soul goes') spans l_015 into the main predicate 知りたいと願う ('I wish to know') on l_016.",
+        "gloss": "I wish to know where a parted soul goes from here",
+        "kind": "sentence",
+        "labels": [
+          {
+            "key": "enjambment",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_07",
+            "occurrenceId": "po_b07_wish_to_know_1",
+            "sourceSegments": [
+              {
+                "end": 10,
+                "lineId": "l_015",
+                "start": 0
+              },
+              {
+                "end": 7,
+                "lineId": "l_016",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b07_wish_to_know",
+        "role": "desire",
+        "surface": "決別した魂の行き場を知りたいと願う"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "たとえ誰か この心癒しても uses たとえ〜ても ('even if someone should heal this heart'), omitting the subject particle が after 誰か.",
+        "gloss": "even if someone should heal this heart",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "concessive",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_08",
+            "occurrenceId": "po_b08_heal_heart_1",
+            "sourceSegments": [
+              {
+                "end": 13,
+                "lineId": "l_017",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b08_heal_heart",
+        "role": "concession",
+        "surface": "たとえ誰か この心癒しても"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "戻れない is the potential negative of 戻る ('cannot go back'), followed by から ('because') to explain the impossibility of returning to before it shone.",
+        "gloss": "because there's no going back to before it shone",
+        "kind": "clause",
+        "labels": [
+          {
+            "key": "potential_negative",
+            "namespace": "modality"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_08",
+            "occurrenceId": "po_b08_cannot_return_1",
+            "sourceSegments": [
+              {
+                "end": 12,
+                "lineId": "l_018",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b08_cannot_return",
+        "role": "reason",
+        "surface": "光るまえに 戻れないから"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "いつか消えた ('that vanished one day') modifies 僕たちの星 ('our star'), marked by topic particle は.",
+        "gloss": "our star that vanished one day",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "relative_clause",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_09",
+            "occurrenceId": "po_b09_our_star_1",
+            "sourceSegments": [
+              {
+                "end": 12,
+                "lineId": "l_019",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b09_our_star",
+        "role": "topic",
+        "surface": "いつか消えた僕たちの星は"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Repetition of 遠く ('far, far') intensifies distance before directional particle へ ('toward the farthest end'), leaving the motion verb unstated.",
+        "gloss": "far, far off toward the farthest end",
+        "kind": "phrase",
+        "labels": [
+          {
+            "key": "ellipsis",
+            "namespace": "syntax"
+          }
+        ],
+        "occurrences": [
+          {
+            "blockId": "b_09",
+            "occurrenceId": "po_b09_farthest_end_1",
+            "sourceSegments": [
+              {
+                "end": 9,
+                "lineId": "l_020",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "phraseId": "p_b09_farthest_end",
+        "role": "destination",
+        "surface": "遠く 遠く 果てへ"
+      }
+    ],
+    "relations": [
+      {
+        "confidence": 0.95,
+        "explanation": "Nominalized topic (〜のは) is equated with the predicate noun phrase 消えた世界 without an explicit copula.",
+        "fromPhraseId": "p_b01_shining",
+        "labels": [
+          {
+            "key": "topic_comment",
+            "namespace": "syntax"
+          }
+        ],
+        "relationId": "rel_b01_copula",
+        "toPhraseId": "p_b01_vanished_world",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "Poetic inversion places the modifying verb phrase before its subject 人の世も and simile 星のように.",
+        "fromPhraseId": "p_b02_burn_out",
+        "labels": [
+          {
+            "key": "inversion",
+            "namespace": "syntax"
+          }
+        ],
+        "relationId": "rel_b02_inversion",
+        "toPhraseId": "p_b02_mortal_world",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "The concessive clause (たとえ〜でも) frames the uncertain question about what can be left behind ahead.",
+        "fromPhraseId": "p_b03_even_if_light",
+        "labels": [
+          {
+            "key": "concessive",
+            "namespace": "discourse"
+          }
+        ],
+        "relationId": "rel_b03_concessive",
+        "toPhraseId": "p_b03_leave_behind",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "S1 defines love and dreams as stars, and S2 states our resolve to keep them lit.",
+        "fromPhraseId": "p_b04_love_dreams",
+        "labels": [
+          {
+            "key": "elaboration",
+            "namespace": "discourse"
+          }
+        ],
+        "relationId": "rel_b04_purpose",
+        "toPhraseId": "p_b04_keep_lit",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.93,
+        "explanation": "Concessive でも contrasts gloomy days of grief with the light that still pours down.",
+        "fromPhraseId": "p_b05_gloomy_days",
+        "labels": [
+          {
+            "key": "contrast",
+            "namespace": "discourse"
+          }
+        ],
+        "relationId": "rel_b05_contrast",
+        "toPhraseId": "p_b05_piercing_light",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Even at the edge of darkness, the light is defined as what endlessly illuminates all.",
+        "fromPhraseId": "p_b06_foot_of_dark",
+        "labels": [
+          {
+            "key": "concessive",
+            "namespace": "discourse"
+          }
+        ],
+        "relationId": "rel_b06_concessive",
+        "toPhraseId": "p_b06_illuminate_all",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.94,
+        "explanation": "Identifying the heart as the barrier leads into the longing to know where a parted soul goes.",
+        "fromPhraseId": "p_b07_this_heart",
+        "labels": [
+          {
+            "key": "sequence",
+            "namespace": "discourse"
+          }
+        ],
+        "relationId": "rel_b07_inner_tension",
+        "toPhraseId": "p_b07_wish_to_know",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "Even if someone heals the heart, returning to before it shone is impossible (戻れないから).",
+        "fromPhraseId": "p_b08_heal_heart",
+        "labels": [
+          {
+            "key": "concessive_reason",
+            "namespace": "discourse"
+          }
+        ],
+        "relationId": "rel_b08_concessive_reason",
+        "toPhraseId": "p_b08_cannot_return",
+        "type": "discourse_link"
+      },
+      {
+        "confidence": 0.95,
+        "explanation": "The topic 僕たちの星は resolves into the open-ended directional phrase 遠く 遠く 果てへ.",
+        "fromPhraseId": "p_b09_our_star",
+        "labels": [
+          {
+            "key": "ellipsis",
+            "namespace": "syntax"
+          }
+        ],
+        "relationId": "rel_b09_closure",
+        "toPhraseId": "p_b09_farthest_end",
+        "type": "discourse_link"
+      }
+    ],
+    "repetitionGroups": [],
+    "schema": "sakurauta.lyrics-grammar-analysis",
+    "schemaVersion": 4,
+    "source": {
+      "contentHash": "sha256:27981257729fd08fadd360ba864d2fbb86eb27afce66d4662b06e5d8ba0c7693",
+      "lineCount": 20,
+      "sourceLanguages": [
+        "ja"
+      ]
+    },
+    "uncertainties": []
+  }
+}

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SakuraUta Lyrics — .suta 学习包与双语 .lrc 曲库</title>
+    <meta
+      name="description"
+      content="Search and download SakuraUta .suta Lyric Study Bundles and bilingual .lrc files with paragraph grammar analysis and external audio sources."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="./">
+          <img class="brand-logo" src="./favicon.svg" alt="SakuraUta" width="28" height="28" />
+          <div class="brand-text">
+            <span class="brand-name">SakuraUta Lyrics</span>
+            <span class="brand-sub" data-i18n="brandSub">.suta 学习包与双语歌词曲库</span>
+          </div>
+        </a>
+
+        <div class="topbar-actions">
+          <span class="stats-pill" id="global-stats-pill">—</span>
+          <a
+            class="btn btn-ghost btn-sm"
+            href="https://github.com/ShiroPrism/SakuraUta"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="navApp"
+          >
+            SakuraUta 主程序
+          </a>
+          <a
+            class="btn btn-ghost btn-sm"
+            href="https://github.com/ShiroPrism/SakuraUta-Lyrics"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" id="lang-toggle" aria-label="Switch language">
+            EN
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" id="theme-toggle" aria-label="Toggle theme">
+            ☀
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <h1 data-i18n="heroTitle">开箱即用的双语歌词与段落语法学习包</h1>
+          <p data-i18n="heroDesc">
+            搜索并下载适配 SakuraUta 的 .suta 歌词学习包（内含双语时间轴、Schema v4 段落语法解析与网易云 / YouTube 外链音源），也提供纯双语 .lrc 文件。下载后放入「设置 → 媒体库 → 歌词文件夹」即可听歌学习。
+          </p>
+        </div>
+        <div class="starter-packs" id="starter-packs">
+          <div class="starter-packs-label" data-i18n="starterLabel">新手 25 首精选开箱体验包（含双平台外链）：</div>
+          <div class="starter-pack-buttons" id="starter-pack-buttons"></div>
+        </div>
+      </section>
+
+      <section class="controls-card" aria-label="Search and filter">
+        <div class="search-row">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              id="search-input"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="搜索歌名或歌手（按 / 聚焦）…"
+              data-i18n-placeholder="searchPlaceholder"
+            />
+            <button type="button" class="search-clear" id="search-clear" hidden aria-label="Clear">×</button>
+          </div>
+
+          <div class="select-group">
+            <select id="source-filter" aria-label="Audio source filter">
+              <option value="all" data-i18n="sourceAll">全部音源</option>
+              <option value="netease" data-i18n="sourceNetease">含网易云外链</option>
+              <option value="youtube" data-i18n="sourceYoutube">含 YouTube 外链</option>
+              <option value="both" data-i18n="sourceBoth">双平台均可用</option>
+            </select>
+            <select id="sort-select" aria-label="Sort order">
+              <option value="artist" data-i18n="sortArtist">按歌手 A–Z</option>
+              <option value="title" data-i18n="sortTitle">按歌名 A–Z</option>
+              <option value="blocks" data-i18n="sortBlocks">按语法段数</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="lang-pills" id="lang-pills"></div>
+          <div class="result-meta">
+            <span id="result-count">0</span>
+            <button type="button" class="btn btn-ghost btn-xs" id="select-visible-btn" data-i18n="selectPage">
+              全选当前已加载
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="song-list-section">
+        <div id="song-list" class="song-list" role="list"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <p data-i18n="emptyText">没有找到匹配的歌曲，试试更换关键词或切换语言筛选。</p>
+        </div>
+        <div class="load-more-wrap" id="load-more-wrap" hidden>
+          <button type="button" class="btn btn-outline" id="load-more-btn" data-i18n="loadMore">加载更多</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="batch-bar" id="batch-bar" hidden>
+      <div class="container batch-bar-inner">
+        <div class="batch-info">
+          <strong id="batch-count">0</strong>
+          <span data-i18n="selectedSuffix">首已选</span>
+          <span class="batch-status" id="batch-status"></span>
+        </div>
+        <div class="batch-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="batch-clear-btn" data-i18n="clearSelection">
+            清空
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" id="batch-download-lrc" data-i18n="batchLrc">
+            打包下载 .lrc (ZIP)
+          </button>
+          <button type="button" class="btn btn-brand btn-sm" id="batch-download-suta" data-i18n="batchSuta">
+            打包下载 .suta (ZIP)
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop" id="preview-modal" hidden role="dialog" aria-modal="true" aria-labelledby="preview-title">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <h2 id="preview-title"></h2>
+            <p class="modal-subtitle" id="preview-subtitle"></p>
+          </div>
+          <button type="button" class="btn btn-ghost btn-sm" id="preview-close" aria-label="Close">×</button>
+        </div>
+        <div class="modal-sources" id="preview-sources"></div>
+        <div class="modal-tabs">
+          <button type="button" class="tab-btn active" data-tab="grammar" data-i18n="tabGrammar">语法与段落解析</button>
+          <button type="button" class="tab-btn" data-tab="lrc" data-i18n="tabLrc">双语 LRC 歌词</button>
+        </div>
+        <div class="modal-body" id="preview-body"></div>
+        <div class="modal-footer">
+          <a class="btn btn-outline btn-sm" id="preview-dl-lrc" download data-i18n="downloadLrc">下载 .lrc</a>
+          <a class="btn btn-brand btn-sm" id="preview-dl-suta" download data-i18n="downloadSuta">下载 .suta</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p data-i18n="footerLicense">
+          脚本与网页代码以 MIT License 开源；歌词正文版权归原词曲作者及版权方所有，仅用于语言学习与个人交流，不托管音频文件。如有版权方要求下架，请提交 GitHub Issue 处理。
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
