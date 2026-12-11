@@ -1,59 +1,62 @@
+English | [简体中文](README.zh-CN.md)
+
 # SakuraUta Lyrics
 
 Curated `.suta` Lyric Study Bundles (bilingual LRC + Schema v4 paragraph grammar analysis + external audio sources) and standalone bilingual `.lrc` lyrics for [SakuraUta](https://github.com/ShiroPrism/SakuraUta).
 
-为 [SakuraUta](https://github.com/ShiroPrism/SakuraUta) 整理的 `.suta` 歌词学习包（双语时间轴 LRC + Schema v4 段落语法解析 + 外链音源声明）与独立双语 `.lrc` 歌词仓库。
+---
+
+## Search & Download
+
+- **Static Search Site (GitHub Pages)**: [https://shiroprism.github.io/SakuraUta-Lyrics/](https://shiroprism.github.io/SakuraUta-Lyrics/)
+  - Search by song title or artist (supports Hiragana / Katakana normalization) and filter by language pair or external audio source.
+  - Download single `.suta` / `.lrc` files, preview bilingual lyrics and grammar points online, or select multiple songs to download as a custom ZIP archive.
+  - **One-click Full Catalog ZIP downloads** per language pair (`.suta` / `.lrc`).
+- **Starter Packs (25 curated songs)**:
+  - [`SakuraUta-Starter-Pack-zh-CN-25.zip`](site/packs/SakuraUta-Starter-Pack-zh-CN-25.zip) (Japanese → Simplified Chinese, with NetEase Cloud Music + YouTube sources)
+  - [`SakuraUta-Starter-Pack-en-25.zip`](site/packs/SakuraUta-Starter-Pack-en-25.zip) (Japanese → English, with NetEase Cloud Music + YouTube sources)
+
+### Quick Usage
+
+1. Download the `.suta` bundles you want (recommended, as SakuraUta reads their grammar analysis and external audio declarations) or `.lrc` files from the [search site](https://shiroprism.github.io/SakuraUta-Lyrics/), or extract a Starter Pack / Full Catalog ZIP above.
+2. Open **SakuraUta → Settings → Library**, add the folder containing these files as a **Lyrics Folder**, and click **Save & Index**.
+3. Even without local audio files, external NetEase Cloud Music / YouTube source declarations inside `.suta` stream and cache audio automatically for immediate listening and study.
 
 ---
 
-## 在线检索与打包下载 / Search & Download
+## Catalog Layout
 
-- **静态搜索站（GitHub Pages）**：支持按歌名、歌手（支持平假名 / 片假名混搜）、语种方向与外链音源筛选，支持单首下载 `.suta` / `.lrc`、在线预览双语歌词与语法要点、勾选多首打包下载，以及**一键下载各语种全部歌曲压缩包**（`.suta` / `.lrc`）。
-- **开箱体验包（Starter Packs，25 首精选）**：
-  - [`SakuraUta-Starter-Pack-zh-CN-25.zip`](site/packs/SakuraUta-Starter-Pack-zh-CN-25.zip)（日译简中，含网易云 + YouTube 双外链）
-  - [`SakuraUta-Starter-Pack-en-25.zip`](site/packs/SakuraUta-Starter-Pack-en-25.zip)（日译英，含网易云 + YouTube 双外链）
-
-### 使用方法 / Quick Usage
-
-1. 下载需要的 `.suta`（推荐，SakuraUta 内含语法解析与外链音源）或 `.lrc` 文件（或直接下载上方 25 首体验包解压）。
-2. 在 **SakuraUta** 的「设置 → 媒体库」中将存放这些文件的目录添加为**歌词文件夹**，点击「保存并索引」。
-3. 若曲库中没有本地音频，`.suta` 内的网易云 / YouTube 外链声明会自动以在线流式播放与缓存供音，开箱即听即学。
-
----
-
-## 曲库目录结构 / Catalog Layout
-
-所有词包按直观的 `<source>-to-<target>` 语言对命名存放：
+All bundles are organized under intuitive `<source>-to-<target>` language-pair directories (`1,401` unique songs, `13` language pairs, `2,922` `.suta` bundles, and `2,922` `.lrc` files):
 
 ```text
 catalog/
   ja-to-zh-CN/
-    suta/          # 1,401 首日语→简体中文 .suta 学习包
-    lrc/           # 1,401 首日语→简体中文双语 .lrc
+    suta/          # 1,401 Japanese → Simplified Chinese .suta bundles
+    lrc/           # 1,401 Japanese → Simplified Chinese bilingual .lrc files
   ja-to-en/
-    suta/          # 1,401 首日语→英文 .suta 学习包
-    lrc/           # 1,401 首日语→英文双语 .lrc
+    suta/          # 1,401 Japanese → English .suta bundles
+    lrc/           # 1,401 Japanese → English bilingual .lrc files
   ja-to-ko/
-    suta/          # 110 首日语→韩文 .suta 学习包
-    lrc/           # 110 首日语→韩文双语 .lrc
-  ja-to-de/        # 其余 10 个语种展示样本（de/es/fr/id/it/pt/ru/th/uk/vi，各 1 首）
+    suta/          # 110 Japanese → Korean .suta bundles
+    lrc/           # 110 Japanese → Korean bilingual .lrc files
+  ja-to-de/        # 10 additional showcase languages (de/es/fr/id/it/pt/ru/th/uk/vi, 1 song each)
   ...
 ```
 
 ---
 
-## 本地脚本与验证 / Local Scripts
+## Local Scripts & Validation
 
-仅依赖 Node.js（v20+ / v24+）内置模块，无需 `npm install`：
+Uses only built-in Node.js (v20+ / v24+) modules with zero `npm install` dependencies:
 
 ```bash
-node scripts/validate-catalog.mjs       # 校验全部 .suta Schema v4 与 .lrc 1:1 配对
-node scripts/build-catalog.mjs          # 生成静态搜索索引 site/data/catalog.json
-node scripts/build-starter-packs.mjs    # 生成 25 首开箱体验包 zip
-node scripts/dev-server.mjs             # 本地启动搜索站预览（默认 http://127.0.0.1:4173）
+node scripts/validate-catalog.mjs       # Validate all .suta Schema v4 bundles & 1:1 .lrc pairing
+node scripts/build-catalog.mjs          # Build static search index site/data/catalog.json
+node scripts/build-starter-packs.mjs    # Build 25-song starter pack ZIP archives
+node scripts/dev-server.mjs             # Preview static search site locally (default http://127.0.0.1:4173)
 ```
 
-从本地源目录同步增量更新（仅只读拷贝，不修改源目录）：
+Sync incremental updates from a local source folder (read-only copy; source folder is never modified):
 
 ```bash
 node scripts/import-from-source.mjs --source "F:\Music\suta-lrc"
@@ -61,7 +64,7 @@ node scripts/import-from-source.mjs --source "F:\Music\suta-lrc"
 
 ---
 
-## 贡献与版权声明 / Contributing & Copyright Notice
+## Contributing & Copyright Notice
 
-- **欢迎 PR**：可使用 SakuraUta 配套的翻译与语法侧写 Skill 生成 `.suta` 与 `.lrc`，放到对应 `catalog/<src>-to-<target>/{suta,lrc}/` 下；PR 会由 GitHub Actions 自动执行 `node scripts/validate-catalog.mjs` 校验格式与配对完整性。
-- **版权与下架说明**：本仓库中的脚本与静态网页代码采用 [MIT License](LICENSE) 开源。歌词正文版权归原词曲作者及版权方所有，本仓库仅作语言学习研究与个人交流整理，不托管任何音频文件；如版权方要求移除特定曲目，请提交 Issue 或联系仓库维护者，核实后将第一时间移除。
+- **Pull Requests Welcome**: Generate `.suta` and `.lrc` pairs using SakuraUta's translation & grammar-profiling Skill and place them under `catalog/<src>-to-<target>/{suta,lrc}/`. Pull requests are automatically validated by GitHub Actions (`node scripts/validate-catalog.mjs`).
+- **License & Takedown Notice**: Scripts and static site source code in this repository are licensed under the [MIT License](LICENSE). Lyric texts remain the copyright of their respective authors and rights holders; this repository is provided solely for language learning and personal study and hosts no audio files. If a rights holder requests removal of specific tracks, please open an issue or contact the maintainer and they will be removed promptly upon verification.
