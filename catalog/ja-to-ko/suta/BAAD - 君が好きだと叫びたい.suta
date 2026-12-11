@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=4990422"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=4990422"],"youtube":["https://youtu.be/u9GaMpzDQnw"]},
   "lrc": [
     "[00:00.25]君が好きだと叫びたい - BAAD",
     "[00:02.82]词：山田恭二",

@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=477250054"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=477250054"],"youtube":["https://youtu.be/oTPYGQnwg0M"]},
   "lrc": [
     "[00:00.00]True Fighter - Future Boyz",
     "[00:01.37]词：櫻井沙羅",

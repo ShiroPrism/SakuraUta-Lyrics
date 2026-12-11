@@ -1,15 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {
-    "netease": [
-      "https://music.163.com/song?id=3431787766",
-      "https://music.163.com/song?id=3420358519"
-    ],
-    "youtube": [
-      "https://www.youtube.com/watch?v=i8b4L1i55OQ"
-    ]
-  },
+  "audioSources": {"netease":["https://music.163.com/song?id=3431787766","https://music.163.com/song?id=3420358519"],"youtube":["https://youtu.be/i8b4L1i55OQ"]},
   "lrc": [
     "[00:00.00]作曲 : シノダ",
     "[00:14.77]触れたら弾けて消えそうな泡のような愛に",

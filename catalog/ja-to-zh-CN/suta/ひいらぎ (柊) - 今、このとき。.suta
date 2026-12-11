@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=28661200"],"youtube":["https://youtu.be/-_9FlQ2fK6Q"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=28661200"],"youtube":["https://youtu.be/2g5mqGZIAlU"]},
   "lrc": [
     "[00:00.000]今、このとき。 (此时此刻。) - ひいらぎ (柊)",
     "[00:00.421]词：恵梨香",

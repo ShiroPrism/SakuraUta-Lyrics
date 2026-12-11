@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=453268086"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=453268086"],"youtube":["https://youtu.be/IhjwoINu7KE"]},
   "lrc": [
     "[00:00.48]Chase the Light! - Fear, and Loathing in Las Vegas",
     "[00:02.41]词：Fear, and Loathing in Las Vegas",

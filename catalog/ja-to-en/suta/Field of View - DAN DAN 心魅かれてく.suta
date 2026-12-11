@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=26084190"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=26084190"],"youtube":["https://youtu.be/f7Z3b_vSjS8"]},
   "lrc": [
     "[00:00.20]DAN DAN 心魅かれてく - Field of View",
     "[00:02.09]词：坂井泉水",

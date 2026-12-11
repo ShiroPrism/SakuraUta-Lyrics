@@ -1,14 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {
-    "netease": [
-      "https://music.163.com/song?id=3438929048"
-    ],
-    "youtube": [
-      "https://www.youtube.com/watch?v=GHXOutwjqyw"
-    ]
-  },
+  "audioSources": {"netease":["https://music.163.com/song?id=3438929048"],"youtube":["https://youtu.be/GHXOutwjqyw"]},
   "lrc": [
     "[00:00.00]作词 : 大原ゆい子",
     "[00:01.00]作曲 : 大原ゆい子",

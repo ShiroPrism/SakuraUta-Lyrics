@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=769870"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=769870"],"youtube":["https://youtu.be/4uhbx-cf_4I"]},
   "lrc": [
     "[00:00.00]あの日タイムマシン - Long Shot Party (ロング・ショット・パーティー)",
     "[00:00.27]词：Long Shot Party",

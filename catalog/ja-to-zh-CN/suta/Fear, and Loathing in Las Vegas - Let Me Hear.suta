@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=29966526"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=29966526"],"youtube":["https://youtu.be/4dOw3TpoHtk"]},
   "lrc": [
     "[00:00.00]Let Me Hear - Fear, and Loathing in Las Vegas",
     "[00:00.84]Written by：Fear, and loathing in Las Vegas",

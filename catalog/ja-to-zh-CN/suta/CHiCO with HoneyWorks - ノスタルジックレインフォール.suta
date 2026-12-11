@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=1454075125"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=1454075125"],"youtube":["https://youtu.be/1rdMN4dB0XI"]},
   "lrc": [
     "[00:00.00]ノスタルジックレインフォール (Nostalgic Rainfall) - CHiCO with HoneyWorks",
     "[00:00.55]词：HoneyWorks",

@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=722932"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=722932"],"youtube":["https://youtu.be/dvXRX5RJiIo"]},
   "lrc": [
     "[00:00.00]エウテルペ (欧忒耳佩) (《罪恶王冠》TV动画插曲) - EGOIST (エゴイスト)",
     "[00:07.78]词：ryo",

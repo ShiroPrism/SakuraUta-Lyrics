@@ -1,6 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
+  "audioSources": {"youtube":["https://youtu.be/0E0mSkKxaXg"]},
   "lrc": [
     "[00:00.26]Van!shment Th!s World - Black Raison d'être",
     "[00:03.12]词：ZAQ",

@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=536623412"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=536623412"],"youtube":["https://youtu.be/wWiPPMGbt8Y"]},
   "lrc": [
     "[00:00.05]Walküre - チェンジ!!!!!",
     "[00:00.64]作词：岩里祐穂",

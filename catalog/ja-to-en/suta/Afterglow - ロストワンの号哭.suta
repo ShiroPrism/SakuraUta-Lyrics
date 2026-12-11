@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=1352526265"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=1352526265"],"youtube":["https://youtu.be/LH7RNKZYTck"]},
   "lrc": [
     "[00:00.56]ロストワンの号哭 (Lost One的号哭) - Afterglow",
     "[00:03.67]词：Neru",

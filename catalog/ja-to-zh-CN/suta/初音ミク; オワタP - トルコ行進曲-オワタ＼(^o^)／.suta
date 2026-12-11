@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=4890958"],"youtube":["https://youtu.be/qMgZ3bmVObk"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=4890958"],"youtube":["https://youtu.be/q4zD-5DE73g"]},
   "lrc": [
     "[00:16.500]朝起きた 寝坊した",
     "[00:16.500]早上醒来 睡过头了",

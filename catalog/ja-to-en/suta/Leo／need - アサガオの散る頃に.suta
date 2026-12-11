@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=2122283431"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=2122283431"],"youtube":["https://youtu.be/X4gG4R54yMU"]},
   "lrc": [
     "[00:00.13]アサガオの散る頃に - Leo/need",
     "[00:02.50]词：ぷす",

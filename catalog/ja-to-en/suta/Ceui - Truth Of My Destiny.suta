@@ -1,6 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
+  "audioSources": {"youtube":["https://youtu.be/2X08TfgBc9w"]},
   "lrc": [
     "[00:00.00]Truth Of My Destiny - Ceui",
     "[00:03.03]詞∶Ceui",

@@ -1,7 +1,7 @@
 {
   "schema": "sakurauta.lyric-study-bundle",
   "formatVersion": 1,
-  "audioSources": {"netease":["https://music.163.com/song?id=2719337570"]},
+  "audioSources": {"netease":["https://music.163.com/song?id=2719337570"],"youtube":["https://youtu.be/vJ8txrytqA8"]},
   "lrc": [
     "[00:00.00]Sparkling Daydream - Black Raison d'être",
     "[00:01.45]词：ZAQ",
