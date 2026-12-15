@@ -2,23 +2,24 @@ English | [简体中文](README.zh-CN.md)
 
 # SakuraUta Lyrics
 
-Curated `.suta` Lyric Study Bundles (bilingual LRC + Schema v4 paragraph grammar analysis + external audio sources) and standalone bilingual `.lrc` lyrics for [SakuraUta](https://github.com/ShiroPrism/SakuraUta).
+Curated cross-language `.suta` Lyric Study Bundles (bilingual LRC + Schema v4 paragraph grammar analysis + external audio sources) and standalone bilingual `.lrc` lyrics for [SakuraUta](https://github.com/ShiroPrism/SakuraUta).
 
 ---
 
 ## Search & Download
 
-- **Static Search Site (GitHub Pages)**: [https://shiroprism.github.io/SakuraUta-Lyrics/](https://shiroprism.github.io/SakuraUta-Lyrics/)
-  - Search by song title or artist (supports Hiragana / Katakana normalization) and filter by language pair or external audio source.
-  - Download single `.suta` / `.lrc` files, preview bilingual lyrics and grammar points online, or select multiple songs to download as a custom ZIP archive.
-  - **One-click Full Catalog ZIP downloads** per language pair (`.suta` / `.lrc`).
+- **Static Search Site (GitHub Pages)**: [https://github.shiroprism.com/SakuraUta-Lyrics/](https://github.shiroprism.com/SakuraUta-Lyrics/)
+  - Built with **Vite + Vue 3 + TypeScript + Tailwind CSS v4** (`web/`), featuring a 2D **Source Language × Target Language** filter matrix and quick presets.
+  - Search by song title or artist (supports Hiragana / Katakana normalization, click-to-filter artist), filter by external audio source, and share filtered views via URL query params.
+  - Switch between all available translations directly inside the preview drawer, download single `.suta` / `.lrc` files, or batch-pack selected tracks into a client-side ZIP.
+  - Open the **Pack Download Center** for 25-track Starter Packs and one-click Full Language Archives (`.suta` / `.lrc`).
 - **Starter Packs (25 curated songs)**:
   - [`SakuraUta-Starter-Pack-zh-CN-25.zip`](site/packs/SakuraUta-Starter-Pack-zh-CN-25.zip) (Japanese → Simplified Chinese, with NetEase Cloud Music + YouTube sources)
   - [`SakuraUta-Starter-Pack-en-25.zip`](site/packs/SakuraUta-Starter-Pack-en-25.zip) (Japanese → English, with NetEase Cloud Music + YouTube sources)
 
 ### Quick Usage
 
-1. Download the `.suta` bundles you want (recommended, as SakuraUta reads their grammar analysis and external audio declarations) or `.lrc` files from the [search site](https://shiroprism.github.io/SakuraUta-Lyrics/), or extract a Starter Pack / Full Catalog ZIP above.
+1. Download the `.suta` bundles you want (recommended, as SakuraUta reads their grammar analysis and external audio declarations) or `.lrc` files from the [search site](https://github.shiroprism.com/SakuraUta-Lyrics/), or extract a Starter Pack / Full Catalog ZIP from the Pack Download Center.
 2. Open **SakuraUta → Settings → Library**, add the folder containing these files as a **Lyrics Folder**, and click **Save & Index**.
 3. Even without local audio files, external NetEase Cloud Music / YouTube source declarations inside `.suta` stream and cache audio automatically for immediate listening and study.
 
@@ -26,34 +27,44 @@ Curated `.suta` Lyric Study Bundles (bilingual LRC + Schema v4 paragraph grammar
 
 ## Catalog Layout
 
-All bundles are organized under intuitive `<source>-to-<target>` language-pair directories (`1,401` unique songs, `13` language pairs, `2,922` `.suta` bundles, and `2,922` `.lrc` files):
+All bundles are organized under `<source>-to-<target>` language-pair directories (`1,594` unique songs, `4` source languages `ja`/`en`/`ko`/`zh`, `21` language pairs, `3,453` `.suta` bundles, and `3,453` `.lrc` files):
 
 ```text
 catalog/
-  ja-to-zh-CN/
-    suta/          # 1,401 Japanese → Simplified Chinese .suta bundles
-    lrc/           # 1,401 Japanese → Simplified Chinese bilingual .lrc files
-  ja-to-en/
-    suta/          # 1,401 Japanese → English .suta bundles
-    lrc/           # 1,401 Japanese → English bilingual .lrc files
-  ja-to-ko/
-    suta/          # 110 Japanese → Korean .suta bundles
-    lrc/           # 110 Japanese → Korean bilingual .lrc files
-  ja-to-de/        # 10 additional showcase languages (de/es/fr/id/it/pt/ru/th/uk/vi, 1 song each)
-  ...
+  ja-to-zh-CN/     # Japanese → Simplified Chinese (1,416 tracks)
+  ja-to-en/        # Japanese → English (1,416 tracks)
+  ja-to-ko/        # Japanese → Korean (221 tracks)
+  ja-to-de/ ...    # 10 additional Japanese target showcases (de/es/fr/id/it/pt/ru/th/uk/vi, 2 tracks each)
+  en-to-zh-CN/     # English → Simplified Chinese (154 tracks)
+  en-to-ja/        # English → Japanese (154 tracks)
+  ko-to-zh-CN/     # Korean → Simplified Chinese (12 tracks)
+  ko-to-en/        # Korean → English (12 tracks)
+  ko-to-ja/        # Korean → Japanese (12 tracks)
+  zh-to-en/        # Chinese → English (12 tracks)
+  zh-to-ja/        # Chinese → Japanese (12 tracks)
+  zh-to-ko/        # Chinese → Korean (12 tracks)
 ```
 
 ---
 
-## Local Scripts & Validation
+## Local Scripts & Frontend Development
 
-Uses only built-in Node.js (v20+ / v24+) modules with zero `npm install` dependencies:
+Catalog validation and build scripts rely solely on built-in Node.js (v20+ / v24+) modules with zero `npm install` dependencies for catalog PRs:
 
 ```bash
 node scripts/validate-catalog.mjs       # Validate all .suta Schema v4 bundles & 1:1 .lrc pairing
-node scripts/build-catalog.mjs          # Build static search index site/data/catalog.json
-node scripts/build-starter-packs.mjs    # Build 25-song starter pack ZIP archives
-node scripts/dev-server.mjs             # Preview static search site locally (default http://127.0.0.1:4173)
+node scripts/build-catalog.mjs          # Build site/data/catalog.json and lightweight site/data/stats.json
+node scripts/build-starter-packs.mjs    # Build 25-song starter packs & full archives (pairs with ≥ 10 tracks)
+node scripts/dev-server.mjs             # Preview built search site locally (http://127.0.0.1:4173)
+```
+
+Search frontend development (`web/`):
+
+```bash
+npm --prefix web install
+npm --prefix web run dev                # Start Vite HMR dev server
+npm --prefix web run typecheck          # Run TypeScript check (vue-tsc)
+npm --prefix web run build              # Build production static assets to web/dist/
 ```
 
 Sync incremental updates from a local source folder (read-only copy; source folder is never modified):
@@ -67,4 +78,4 @@ node scripts/import-from-source.mjs --source "F:\Music\suta-lrc"
 ## Contributing & Copyright Notice
 
 - **Pull Requests Welcome**: Generate `.suta` and `.lrc` pairs using SakuraUta's translation & grammar-profiling Skill and place them under `catalog/<src>-to-<target>/{suta,lrc}/`. Pull requests are automatically validated by GitHub Actions (`node scripts/validate-catalog.mjs`).
-- **License & Takedown Notice**: Scripts and static site source code in this repository are licensed under the [MIT License](LICENSE). Lyric texts remain the copyright of their respective authors and rights holders; this repository is provided solely for language learning and personal study and hosts no audio files. If a rights holder requests removal of specific tracks, please open an issue or contact the maintainer and they will be removed promptly upon verification.
+- **License & Takedown Notice**: Scripts and web app source code in this repository are licensed under the [MIT License](LICENSE). Lyric texts remain the copyright of their respective authors and rights holders; this repository is provided solely for language learning and personal study and hosts no audio files. If a rights holder requests removal of specific tracks, please open an issue or contact the maintainer and they will be removed promptly upon verification.

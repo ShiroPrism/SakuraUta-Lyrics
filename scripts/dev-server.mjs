@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const WEB_DIST_DIR = path.join(REPO_ROOT, 'web', 'dist');
 const SITE_DIR = path.join(REPO_ROOT, 'site');
 const CATALOG_DIR = path.join(REPO_ROOT, 'catalog');
 
@@ -15,6 +16,8 @@ const MIME_TYPES = {
   '.js': 'application/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.woff2': 'font/woff2',
   '.zip': 'application/zip',
   '.suta': 'application/json; charset=utf-8',
   '.lrc': 'text/plain; charset=utf-8',
@@ -36,11 +39,18 @@ const server = createServer(async (req, res) => {
       decodedPath = '/index.html';
     }
 
-    let baseDir = SITE_DIR;
+    let baseDir = existsSync(WEB_DIST_DIR) ? WEB_DIST_DIR : SITE_DIR;
     let relPath = decodedPath.slice(1);
+
     if (decodedPath.startsWith('/catalog/')) {
       baseDir = CATALOG_DIR;
       relPath = decodedPath.slice('/catalog/'.length);
+    } else if (decodedPath.startsWith('/data/')) {
+      baseDir = path.join(SITE_DIR, 'data');
+      relPath = decodedPath.slice('/data/'.length);
+    } else if (decodedPath.startsWith('/packs/')) {
+      baseDir = path.join(SITE_DIR, 'packs');
+      relPath = decodedPath.slice('/packs/'.length);
     }
 
     const targetPath = path.resolve(baseDir, relPath);

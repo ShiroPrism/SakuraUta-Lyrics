@@ -23,20 +23,30 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+          cache: 'npm'
+          cache-dependency-path: web/package-lock.json
 
       - name: Validate catalog
         run: node scripts/validate-catalog.mjs
 
-      - name: Build catalog index and starter packs
+      - name: Build catalog index, stats manifest, and packs
         run: |
           node scripts/build-catalog.mjs
           node scripts/build-starter-packs.mjs
+
+      - name: Build search web app
+        run: |
+          npm --prefix web ci
+          npm --prefix web run typecheck
+          npm --prefix web run build
 
       - name: Assemble GitHub Pages artifact
         run: |
           rm -rf _site
           mkdir -p _site
-          cp -r site/* _site/
+          cp -r web/dist/* _site/
+          cp -r site/data _site/data
+          cp -r site/packs _site/packs
           cp -r catalog _site/catalog
 
       - uses: actions/upload-pages-artifact@v3

@@ -8,10 +8,12 @@ import zlib from 'node:zlib';
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CATALOG_DIR = path.join(REPO_ROOT, 'catalog');
 const CATALOG_JSON_PATH = path.join(REPO_ROOT, 'site', 'data', 'catalog.json');
+const STATS_JSON_PATH = path.join(REPO_ROOT, 'site', 'data', 'stats.json');
 const PACKS_DIR = path.join(REPO_ROOT, 'site', 'packs');
 
 const PACK_COUNT = 25;
 const MAX_PER_ARTIST = 2;
+const FULL_PACK_MIN_TRACKS = 10;
 
 const CRC_TABLE = (() => {
   const table = new Uint32Array(256);
@@ -323,30 +325,34 @@ async function main() {
   const zhPack = await createPack('ja-to-zh-CN', 'SakuraUta-Starter-Pack-zh-CN-25.zip', selected);
   const enPack = await createPack('ja-to-en', 'SakuraUta-Starter-Pack-en-25.zip', selected);
 
-  const majorPairs = ['ja-to-zh-CN', 'ja-to-en', 'ja-to-ko'];
   const fullPacks = [];
-  for (const pairId of majorPairs) {
-    const pairMeta = catalog.stats.languagePairs.find((p) => p.id === pairId);
-    const songsForPair = catalog.songs.filter((song) => Boolean(song.variants[pairId]));
-    if (!pairMeta || songsForPair.length === 0) continue;
-    const archives = await createFullPairArchives(pairId, songsForPair);
+  for (const pairMeta of catalog.stats.languagePairs) {
+    if (pairMeta.count < FULL_PACK_MIN_TRACKS) continue;
+    const songsForPair = catalog.songs.filter((song) => Boolean(song.variants[pairMeta.id]));
+    if (songsForPair.length === 0) continue;
+    const archives = await createFullPairArchives(pairMeta.id, songsForPair);
     fullPacks.push({
-      id: pairId,
+      id: pairMeta.id,
+      source: pairMeta.source,
+      target: pairMeta.target,
       labelZh: pairMeta.labelZh,
       labelEn: pairMeta.labelEn,
       count: songsForPair.length,
       ...archives
     });
     console.log(
-      `✓ Built full ${pairId}: ${archives.suta.fileName} (${(archives.suta.bytes / 1048576).toFixed(2)} MB), ${archives.lrc.fileName} (${(archives.lrc.bytes / 1048576).toFixed(2)} MB)`
+      `✓ Built full ${pairMeta.id}: ${archives.suta.fileName} (${(archives.suta.bytes / 1048576).toFixed(2)} MB), ${archives.lrc.fileName} (${(archives.lrc.bytes / 1048576).toFixed(2)} MB)`
     );
   }
 
+  const pairTotalCount = catalog.stats.languagePairs.length;
   const allArchives = await createAllLanguagesArchives(catalog);
   fullPacks.push({
     id: 'all',
-    labelZh: '全部 13 语种合集',
-    labelEn: 'All 13 Languages',
+    source: 'all',
+    target: 'all',
+    labelZh: `全部 ${pairTotalCount} 组语种合集`,
+    labelEn: `All ${pairTotalCount} Language Pairs`,
     count: catalog.stats.totalSuta,
     ...allArchives
   });
@@ -356,7 +362,14 @@ async function main() {
 
   catalog.starterPacks = [zhPack, enPack];
   catalog.fullPacks = fullPacks;
+  catalog.stats.starterPackSongs = zhPack.count;
   await writeFile(CATALOG_JSON_PATH, `${JSON.stringify(catalog)}\n`, 'utf8');
+
+  if (existsSync(STATS_JSON_PATH)) {
+    const manifest = JSON.parse(await readFile(STATS_JSON_PATH, 'utf8'));
+    manifest.starterPackSongs = zhPack.count;
+    await writeFile(STATS_JSON_PATH, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+  }
 
   console.log(`✓ Built ${zhPack.fileName} (${zhPack.count} tracks, ${(zhPack.bytes / 1024).toFixed(1)} KB)`);
   console.log(`✓ Built ${enPack.fileName} (${enPack.count} tracks, ${(enPack.bytes / 1024).toFixed(1)} KB)`);

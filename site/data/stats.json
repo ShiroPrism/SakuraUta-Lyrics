@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T07:12:05.533Z",
+  "uniqueSongs": 1594,
+  "languagePairCount": 21,
+  "sourceLangCount": 4,
+  "totalSuta": 3453,
+  "totalLrc": 3453,
+  "starterPackSongs": 25,
+  "sourceLangs": [
+    {
+      "code": "ja",
+      "labelZh": "日语",
+      "labelEn": "Japanese",
+      "songs": 1416,
+      "pairs": 13
+    },
+    {
+      "code": "en",
+      "labelZh": "英语",
+      "labelEn": "English",
+      "songs": 154,
+      "pairs": 2
+    },
+    {
+      "code": "ko",
+      "labelZh": "韩语",
+      "labelEn": "Korean",
+      "songs": 12,
+      "pairs": 3
+    },
+    {
+      "code": "zh",
+      "labelZh": "中文",
+      "labelEn": "Chinese",
+      "songs": 12,
+      "pairs": 3
+    }
+  ],
+  "languagePairs": [
+    {
+      "id": "ja-to-zh-CN",
+      "source": "ja",
+      "target": "zh-CN",
+      "labelZh": "日 → 简中",
+      "labelEn": "JA → zh-CN",
+      "count": 1416
+    },
+    {
+      "id": "ja-to-en",
+      "source": "ja",
+      "target": "en",
+      "labelZh": "日 → 英文",
+      "labelEn": "JA → EN",
+      "count": 1416
+    },
+    {
+      "id": "ja-to-ko",
+      "source": "ja",
+      "target": "ko",
+      "labelZh": "日 → 韩文",
+      "labelEn": "JA → KO",
+      "count": 221
+    },
+    {
+      "id": "ja-to-de",
+      "source": "ja",
+      "target": "de",
+      "labelZh": "日 → 德文",
+      "labelEn": "JA → DE",
+      "count": 2
+    },
+    {
+      "id": "ja-to-es",
+      "source": "ja",
+      "target": "es",
+      "labelZh": "日 → 西班牙语",
+      "labelEn": "JA → ES",
+      "count": 2
+    },
+    {
+      "id": "ja-to-fr",
+      "source": "ja",
+      "target": "fr",
+      "labelZh": "日 → 法文",
+      "labelEn": "JA → FR",
+      "count": 2
+    },
+    {
+      "id": "ja-to-id",
+      "source": "ja",
+      "target": "id",
+      "labelZh": "日 → 印尼语",
+      "labelEn": "JA → ID",
+      "count": 2
+    },
+    {
+      "id": "ja-to-it",
+      "source": "ja",
+      "target": "it",
+      "labelZh": "日 → 意大利语",
+      "labelEn": "JA → IT",
+      "count": 2
+    },
+    {
+      "id": "ja-to-pt",
+      "source": "ja",
+      "target": "pt",
+      "labelZh": "日 → 葡萄牙语",
+      "labelEn": "JA → PT",
+      "count": 2
+    },
+    {
+      "id": "ja-to-ru",
+      "source": "ja",
+      "target": "ru",
+      "labelZh": "日 → 俄文",
+      "labelEn": "JA → RU",
+      "count": 2
+    },
+    {
+      "id": "ja-to-th",
+      "source": "ja",
+      "target": "th",
+      "labelZh": "日 → 泰语",
+      "labelEn": "JA → TH",
+      "count": 2
+    },
+    {
+      "id": "ja-to-uk",
+      "source": "ja",
+      "target": "uk",
+      "labelZh": "日 → 乌克兰语",
+      "labelEn": "JA → UK",
+      "count": 2
+    },
+    {
+      "id": "ja-to-vi",
+      "source": "ja",
+      "target": "vi",
+      "labelZh": "日 → 越南语",
+      "labelEn": "JA → VI",
+      "count": 2
+    },
+    {
+      "id": "en-to-zh-CN",
+      "source": "en",
+      "target": "zh-CN",
+      "labelZh": "英 → 简中",
+      "labelEn": "EN → zh-CN",
+      "count": 154
+    },
+    {
+      "id": "en-to-ja",
+      "source": "en",
+      "target": "ja",
+      "labelZh": "英 → 日文",
+      "labelEn": "EN → JA",
+      "count": 154
+    },
+    {
+      "id": "ko-to-zh-CN",
+      "source": "ko",
+      "target": "zh-CN",
+      "labelZh": "韩 → 简中",
+      "labelEn": "KO → zh-CN",
+      "count": 12
+    },
+    {
+      "id": "ko-to-en",
+      "source": "ko",
+      "target": "en",
+      "labelZh": "韩 → 英文",
+      "labelEn": "KO → EN",
+      "count": 12
+    },
+    {
+      "id": "ko-to-ja",
+      "source": "ko",
+      "target": "ja",
+      "labelZh": "韩 → 日文",
+      "labelEn": "KO → JA",
+      "count": 12
+    },
+    {
+      "id": "zh-to-en",
+      "source": "zh",
+      "target": "en",
+      "labelZh": "中 → 英文",
+      "labelEn": "ZH → EN",
+      "count": 12
+    },
+    {
+      "id": "zh-to-ja",
+      "source": "zh",
+      "target": "ja",
+      "labelZh": "中 → 日文",
+      "labelEn": "ZH → JA",
+      "count": 12
+    },
+    {
+      "id": "zh-to-ko",
+      "source": "zh",
+      "target": "ko",
+      "labelZh": "中 → 韩文",
+      "labelEn": "ZH → KO",
+      "count": 12
+    }
+  ]
+}
