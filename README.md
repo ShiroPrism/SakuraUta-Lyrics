@@ -2,6 +2,8 @@ English | [简体中文](README.zh-CN.md)
 
 # SakuraUta Lyrics
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
+
 Curated cross-language `.suta` Lyric Study Bundles (bilingual LRC + Schema v4 paragraph grammar analysis + external audio sources) and standalone bilingual `.lrc` lyrics for [SakuraUta](https://github.com/ShiroPrism/SakuraUta).
 
 ---
@@ -75,7 +77,12 @@ node scripts/import-from-source.mjs --source "F:\Music\suta-lrc"
 
 ---
 
-## Contributing & Copyright Notice
+## Contributing
 
-- **Pull Requests Welcome**: Generate `.suta` and `.lrc` pairs using SakuraUta's translation & grammar-profiling Skill and place them under `catalog/<src>-to-<target>/{suta,lrc}/`. Pull requests are automatically validated by GitHub Actions (`node scripts/validate-catalog.mjs`).
-- **License & Takedown Notice**: Scripts and web app source code in this repository are licensed under the [MIT License](LICENSE). Lyric texts remain the copyright of their respective authors and rights holders; this repository is provided solely for language learning and personal study and hosts no audio files. If a rights holder requests removal of specific tracks, please open an issue or contact the maintainer and they will be removed promptly upon verification.
+- **Pull Requests Welcome**: Generate `.suta` and `.lrc` pairs using SakuraUta's translation & grammar-profiling skills ([ShiroPrism/make-skills](https://github.com/ShiroPrism/make-skills)) and place them under `catalog/<src>-to-<target>/{suta,lrc}/`. Pull requests are automatically validated by GitHub Actions (`node scripts/validate-catalog.mjs`).
+
+## License & Disclaimer
+
+- **Data License**: The bilingual translations, grammar breakdowns, and structured annotations in this repository (Copyright © 2026 ShiroPrism) are licensed under the **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE)** license. They are provided strictly for personal language learning, exchange, and non-commercial research; unauthorized commercial redistribution or resale is prohibited.
+- **Original Lyrics Copyright & Takedown Disclaimer**: All original lyric texts included in the dataset remain the sole copyright of their respective lyricists, composers, publishers, and rights management organizations, and this repository hosts no audio files. This project provides aligned annotations solely for foreign language study and research; if any rights holder objects or identifies a copyright issue, please open a [GitHub Issue](https://github.com/ShiroPrism/SakuraUta-Lyrics/issues) or contact the repository maintainer by email, and the corresponding entry will be removed promptly upon verification.
+- **Related Repositories**: The [SakuraUta](https://github.com/ShiroPrism/SakuraUta) desktop client is licensed under **GNU GPL v3.0 (`GPL-3.0-only`)**, and the accompanying Agent Skill workflows and `.suta` Schema specifications ([ShiroPrism/make-skills](https://github.com/ShiroPrism/make-skills)) are licensed under the **MIT License**.

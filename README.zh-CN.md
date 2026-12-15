@@ -2,6 +2,8 @@
 
 # SakuraUta Lyrics
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
+
 为 [SakuraUta](https://github.com/ShiroPrism/SakuraUta) 整理的跨语种 `.suta` 歌词学习包（双语时间轴 LRC + Schema v4 段落语法解析 + 外链音源声明）与独立双语 `.lrc` 歌词仓库。
 
 ---
@@ -75,7 +77,12 @@ node scripts/import-from-source.mjs --source "F:\Music\suta-lrc"
 
 ---
 
-## 贡献与版权声明
+## 贡献指南
 
-- **欢迎 PR**：可使用 SakuraUta 配套的翻译与语法侧写 Skill 生成 `.suta` 与 `.lrc`，放到对应 `catalog/<src>-to-<target>/{suta,lrc}/` 下；PR 会由 GitHub Actions 自动执行 `node scripts/validate-catalog.mjs` 校验格式与配对完整性。
-- **版权与下架说明**：本仓库中的脚本与网页代码采用 [MIT License](LICENSE) 开源。歌词正文版权归原词曲作者及版权方所有，本仓库仅作语言学习研究与个人交流整理，不托管任何音频文件；如版权方要求移除特定曲目，请提交 Issue 或联系仓库维护者，核实后将第一时间移除。
+- **欢迎 PR**：可使用 SakuraUta 配套的翻译与语法侧写 Skill（[ShiroPrism/make-skills](https://github.com/ShiroPrism/make-skills)）生成 `.suta` 与 `.lrc`，放到对应 `catalog/<src>-to-<target>/{suta,lrc}/` 下；PR 会由 GitHub Actions 自动执行 `node scripts/validate-catalog.mjs` 校验格式与配对完整性。
+
+## 开源协议与免责声明
+
+- **数据许可**：本仓库中的双语译文、语法解析与结构化标注数据（Copyright © 2026 ShiroPrism）采用 **[CC BY-NC-SA 4.0](LICENSE)** 协议发布，仅限个人外语学习、交流与非商业研究使用，禁止未经授权的商业搬运与售卖。
+- **原歌词版权与免责声明**：数据集中包含的原始歌词文本版权归原词曲作者、发行方及所属版权管理机构所有，本仓库不托管任何音频文件。本项目仅出于外语学习与研究目的提供对齐标注；如涉及版权问题，请通过 [GitHub Issue](https://github.com/ShiroPrism/SakuraUta-Lyrics/issues) 或仓库维护者邮箱联系，核实后将第一时间下架对应条目。
+- **关联仓库协议**：[SakuraUta](https://github.com/ShiroPrism/SakuraUta) 客户端主程序采用 **GNU GPL v3.0 (`GPL-3.0-only`)** 开源；配套 Agent Skill 工作流与 `.suta` Schema 规范（[ShiroPrism/make-skills](https://github.com/ShiroPrism/make-skills)）采用 **MIT** 协议开源。

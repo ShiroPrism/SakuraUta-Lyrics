@@ -95,7 +95,7 @@ export const I18N = {
       '打开 SakuraUta「设置 → 媒体库」，添加解压后的目录为歌词文件夹并点击「保存并索引」。'
     ],
     footerLicense:
-      '脚本与网页代码以 MIT License 开源；歌词正文版权归原词曲作者及版权方所有，仅用于语言学习与个人交流，不托管音频文件。如有版权方要求下架，请提交 GitHub Issue 处理。',
+      '本仓库中的双语译文与语法解析数据采用 CC BY-NC-SA 4.0 协议发布（仅限个人学习与非商业研究）；原始歌词文本版权归原词曲作者及版权方所有，不托管任何音频文件。如有版权问题，请通过 GitHub Issue 或联系仓库维护者邮箱处理下架。',
     close: '关闭'
   },
   en: {
@@ -183,7 +183,7 @@ export const I18N = {
       'Open SakuraUta → Settings → Library, add the folder as a Lyrics Folder, and click "Save & Index".'
     ],
     footerLicense:
-      'Scripts & site code are MIT-licensed. Lyrics remain the copyright of their respective owners and are shared solely for language study without hosting audio files. Copyright holders may open a GitHub Issue for prompt removal.',
+      'Bilingual translations & grammar annotations are licensed under CC BY-NC-SA 4.0 (personal study & non-commercial research only). Original lyrics remain the copyright of their respective owners; no audio files are hosted. For takedown requests, please open a GitHub Issue or contact the maintainer.',
     close: 'Close'
   }
 } as const;
